@@ -2,7 +2,7 @@
 baseurl = "https://genmin.icu"
 languageCode = "zh-cn"
 title = "GenshinMinecraftの小小藏身地"
-timeout = "120s"
+timeout = "12000s"
 
 # Theme i18n support
 # Available values: en, fr, id, ja, ko, pt-br, zh-cn, zh-tw, es, de, nl, it, th, el, uk, ar
