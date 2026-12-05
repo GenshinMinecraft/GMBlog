@@ -1,7 +1,7 @@
 ---
 title: 记第二次家庭网络更新
 description: 小修小补
-date: 2026-12-5
+date: 2026-12-05
 slug: updatenetwork2
 image: https://img.genmin.icu/p/updatenetwork2/image-11.png
 categories:
