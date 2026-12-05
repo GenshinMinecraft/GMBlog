@@ -4,7 +4,7 @@ title: Alist避免踩坑小技巧
 description: 不会吧不会吧，不会还有人2023都没有自己的alist把！
 date: 2023-07-21
 slug: alist
-image: https://i2.100024.xyz/2023/07/21/sfr1h3.webp
+image: https://img.genmin.icu/p/alist/image.png
 categories:
     - Main
     - Linux
@@ -39,7 +39,6 @@ categories:
 
 ***平民玩家（不充钱）可以选择阿里云盘以及Onedrive做搭配一起使用*** \
 ***富哥可以选择夸克云盘，便宜超级稳定，百兆轻松跑满***
-![](https://i2.100024.xyz/2023/07/21/uky4e4.webp)
 
 ## Part2：搭建机器的选择
 

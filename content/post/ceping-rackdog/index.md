@@ -249,9 +249,6 @@ Speedtest.net	 8849.05 Mbps	 8534.30 Mbps	 1.34	  0.0%
 移动Chengdu	 341.01 Mbps	 3350.41 Mbps	 269.56	  0.0%
 ```
 
-### Ping （Powered By Itdog）
-![](https://i2.100024.xyz/2023/12/19/x317hj.webp)
-
 ### 完整测试Link
 <https://paste.spiritlhl.net/code/QmkNZ2.txt>
 

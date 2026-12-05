@@ -3,7 +3,7 @@ title: Rclone挂载以及Fuse问题解决
 description: Fuse一直是Rclone挂载的头疼问题呢~
 date: 2023-07-21
 slug: Rclone-Fuse
-image: https://img.genmin.icu/p/Rclone-Fuse/logo_on_light__horizontal_color.svg
+image: https://img.genmin.icu/p/Rclone-Fuse/123.svg
 categories:
     - Main
     - Linux

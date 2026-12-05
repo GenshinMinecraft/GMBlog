@@ -3,7 +3,7 @@ title: 免费领取.Link域名一年
 description: 免费获取域名哦~~
 date: 2023-07-20
 slug: FreeLinkDomain
-image: https://i2.100024.xyz/2023/07/20/10fybfn.webp
+image: https://img.genmin.icu/p/FreeLinkDomain/image.png
 categories:
     - Main
     - Free
@@ -24,7 +24,7 @@ categories:
 
 ## 教程
 ### [进入网站](https://www.dynadot.com/register-your-free-link-domain) 
-![网址](https://i2.100024.xyz/2023/07/20/10fybfn.webp)
+![alt text](https://img.genmin.icu/p/FreeLinkDomain/image.png)
 
 ### 查询域名
 在中间的输入框内输入你想注册的域名的前缀，并点击右边的查询按钮，

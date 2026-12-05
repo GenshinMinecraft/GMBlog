@@ -18,7 +18,7 @@ categories:
 
 慈善埋今天早上在群里说给大伙来个免费的Blog 虚拟主机，**仅支持Blog，合法的Blog**
  
-![](https://i2.100024.xyz/2024/01/25/oxdd7j.webp)
+![alt text](https://img.genmin.icu/p/ceping-nomaifreehost/image.png)
  
 刚才就给我们开了，是人工手动审核的
  
@@ -26,7 +26,7 @@ categories:
  
 可以看到，线路还是很不错的，国内访问性满分
 
-![Screenshot_20240125-150927](https://i2.100024.xyz/2024/01/25/oyp53r.webp)
+![alt text](https://img.genmin.icu/p/ceping-nomaifreehost/image-1.png)
 
 甚至**高墙地区都可以连**(泉州等地)，慈善埋太好了
  

@@ -1,10 +1,6 @@
 ---
 title: Friends
 links:
-  - title: 龙青的瞎羁绊哔哔
-    description: 探寻极限，感受力量
-    website: https://dfs.moe/
-    image: https://backend.dfs.moe/api/v2/objects/avatar/litu839xb2ehxplt2f.jpg
   - title: 白翎工作室
     description: 可爱
     website: https://shiroaudio.link/
@@ -12,7 +8,7 @@ links:
   - title: solaireh3
     description: 愛しの君とこの世のはたて
     website: https://xxxh.de
-    image: https://xxxh.de/upload/IMG_1966.gif
+    image: https://img.ashlord.com/537.png
   - title: 冬冬的博客
     description: 一个热爱技术的开发者
     website: https://blog.udo.moe/
