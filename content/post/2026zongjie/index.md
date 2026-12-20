@@ -28,17 +28,16 @@ Hi，这里是 GenshinMinecraft
 你可以通过下面的方式找到我:
 
 - Github: https://github.com/GenshinMinecraft
-  
-  ![alt text](image-30.png)
+  ![](image-30.png)
 - Telegram: https://t.me/C1oudF1are
   
-  ![alt text](image-31.png)
+  ![](image-31.png)
 - Telegram Channel: https://t.me/we_love_opensource
   
-  ![alt text](image-32.png)
+  ![](image-32.png)
 - My Blog: https://genmin.icu
   
-  ![alt text](image-33.png)
+  ![](image-33.png)
 - E-mail: gm@highp.ing
 
 - Nodeseek: https://www.nodeseek.com/space/9617#/general
@@ -102,7 +101,7 @@ Hi，这里是 GenshinMinecraft
 
 [Hugo 框架](https://github.com/gohugoio/hugo) + [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 这套主题，我相信你**一定**在其他人的博客见到过类似的模板，这不重要
 
-![alt text](image.png)
+![](image.png)
 
 很不好意思，我的博客主题就是纯粹的原版 [Stack](https://github.com/CaiJimmy/hugo-theme-stack) 主题，完全没有任何的改动，只有一些自定义的 Icon 和 Title 之类的，所以造成了如此地同质化
 
@@ -121,7 +120,7 @@ Hi，这里是 GenshinMinecraft
 
 如果你是从电脑端观看本文，你就会觉得至少还是挺清爽的:
 
-![alt text](image-1.png)
+![](image-1.png)
 
 左侧菜单、中间正文、右侧目录，没有任何多余的东西。该说我是懒还是说“自视清高”，但是这就是这个主题的初始模样啊...
 
@@ -137,7 +136,7 @@ Hi，这里是 GenshinMinecraft
 
 我想也没什么好说的，也没有几个访问我的网站的用户会直接从国内访问吧 *(现在好像阻断不是很严重了，都是可以直接访问到主站的，最多图片加载慢点)*
 
-![alt text](image-2.png)
+![](image-2.png)
 
 图片看似有个 `img.genmin.icu` 的域名，但其实只是之前折腾多 CDN 的 GeoDNS 分流的实验产物罢了。现在这个域名只是绑定到了 Pages 的另一个域名而已...... *(你甚至可以用这个 img 域名来访问主站而与原站无任何区别)*
 
@@ -245,7 +244,7 @@ Hi，这里是 GenshinMinecraft
 
 考前还和几位好友一同去图书馆坐坐，但我只称之为`拼好饭聚会`。因为早上学完习后，中午一齐点外卖 (大概率是拼好饭)，去食堂吃完后，下午就没什么精神学习了
 
-![alt text](791e57f7-7e1f-497a-9d32-2f54e6a8855e_compressed.jpeg)
+![](791e57f7-7e1f-497a-9d32-2f54e6a8855e_compressed.jpeg)
 
 临时抱抱佛脚还是很爽的。我自认为我是个**极度依赖氛围**的人，只有在大家都在学习的时候我才能静下心来看会书，回到家即使不看电脑手机也永远**心不在焉**——而图书馆小聚感觉还不错
 
@@ -265,7 +264,7 @@ Hi，这里是 GenshinMinecraft
 
 结果一看吓死个人，维 D 含量**远低于**普通人。从那时开始，我就疯狂吃钙片和补剂了
 
-![alt text](image-3.png)
+![](image-3.png)
 
 > 脆骨症玩家
 
@@ -345,13 +344,13 @@ Hi，这里是 GenshinMinecraft
 
 14 号那天天上至少有两台我的飞机，还好没有撞到任何东西。至少空中的素材我是有保障的
 
-![alt text](ezgif-71e537c2edb151d8.gif)
+![](ezgif-71e537c2edb151d8.gif)
 
 > 有点猖狂了，Avata 360 和 Flip 装一块来
 
 拍完之后，素材总量大概在 790G 左右:
 
-![alt text](image-4.png)
+![](image-4.png)
 
 每次活动完之后都得给学校交点东西，最绝的就是拍完当晚交剪辑视频
 
@@ -360,7 +359,7 @@ Hi，这里是 GenshinMinecraft
 视频成片还是挺正常的，放在这了:
 
 [梧高 2026 体育运动 个人混剪 —— Bilibili](https://www.bilibili.com/video/BV1DpsE6iELu)
-[![alt text](final4k60-封面.jpg)](https://www.bilibili.com/video/BV1DpsE6iELu)
+[![](final4k60-封面.jpg)](https://www.bilibili.com/video/BV1DpsE6iELu)
 
 为集体干事的部门就是这样，装备多，人才少，不过校运会整体还算好的，至少给我飞爽了
 
@@ -382,7 +381,7 @@ Hi，这里是 GenshinMinecraft
 
 > 绿，太 TM 绿了
 
-![alt text](image-7.png)
+![](image-7.png)
 
 所有参数自动挡，直出原始色彩就这么绿
 
@@ -398,7 +397,7 @@ Hi，这里是 GenshinMinecraft
 
 实在不敢将 Flip 这种小飞机飞到高空中拍烟花，还是在极黑的乡村夜晚，等会一个空对地导弹就给我击落了
 
-![alt text](11月29日.gif)
+![](11月29日.gif)
 
 > 真的没人觉得这个很像长夜月的那个蘑菇吗？
 
@@ -408,7 +407,7 @@ Hi，这里是 GenshinMinecraft
 
 顺便，还收到了我哥送的红包
 
-![alt text](image-8.png)
+![](image-8.png)
 
 > DDR5 16G 的笔记本条，可惜我没地方插了，我笔记本都插满 64G 了
 
@@ -430,7 +429,7 @@ Hi，这里是 GenshinMinecraft
 
 五晚 两张大床房只需要 1590 RMB，可以说住宿这一块是我们**最省钱**的一 Part
 
-![alt text](image-9.png)
+![](image-9.png)
 
 平均 80R / 人 / 晚，而且还不是很偏僻，就在珠江新城旁边，感谢美团
 
@@ -456,7 +455,7 @@ Hi，这里是 GenshinMinecraft
 
 红榜当然是**麦麦**，当时正值薯条多重奏活动时期，我一个人吃了三份双重奏，没给我撑死
 
-![alt text](FBDE002F-5C2F-4931-9C9B-42FA5E002746.png)
+![](FBDE002F-5C2F-4931-9C9B-42FA5E002746.png)
 
 黑榜是在 Subway 吃的**赛百味**，个人**极度**不喜欢，价格高是一说，真难吃啊
 
@@ -473,7 +472,7 @@ Hi，这里是 GenshinMinecraft
 
 二话不说我们一人一件:
 
-![alt text](image-10.png)
+![](image-10.png)
 
 我的是那件巨大的 33 无语表情，另外左边那件小电视的也是出自我的设计大手
 
@@ -533,7 +532,7 @@ Hi，这里是 GenshinMinecraft
 
 一是考虑时间，二是考虑第一天人山人海
 
-![alt text](image-11.png)
+![](image-11.png)
 
 85R / 人 / 天，还行
 
@@ -547,7 +546,7 @@ Hi，这里是 GenshinMinecraft
 
 四个人分成两队，一队人去看痛车展，一队去看主场馆
 
-![alt text](IMG_20260718_132138_compressed.jpeg)
+![](IMG_20260718_132138_compressed.jpeg)
 
 看展也是个运动项目，走一天下来几乎**累死**
 
@@ -565,7 +564,7 @@ Hi，这里是 GenshinMinecraft
 
 首先是糖到没边的**永雏塔菲**的手抓玩偶
 
-![alt text](IMG_20260718_130343_compressed.jpeg)
+![](IMG_20260718_130343_compressed.jpeg)
 
 太好笑了，虽然我不看 V，一个都不看，但是我还是斥巨资 78R 买了个看起来最不糖的表情。买的时候根本没考虑其用处 *(现在也考虑不到)*
 
@@ -575,7 +574,7 @@ Hi，这里是 GenshinMinecraft
 
 接下来是这个来自 星见夏空 LETECIEL 的有线耳机[「薇空事·雨」](https://www.leteciel.com/products/rain/) + 小尾巴[「使魔」](https://www.leteciel.com/products/shima/)
 
-![alt text](IMG_20261212_101657_compressed.jpeg)
+![](IMG_20261212_101657_compressed.jpeg)
 
 买的原因只是因为路过摊位的时候试听了一下，自觉不错 *(会场老嘈杂了)*
 
@@ -597,7 +596,7 @@ Hi，这里是 GenshinMinecraft
 
 并且其 APP 也是相当简陋，虽然不会经常打开就是了
 
-![alt text](image-12.png)
+![](image-12.png)
 
 所以，这小尾巴现在仅用于我平板打游戏接有线耳机用
 
@@ -615,7 +614,7 @@ Hi，这里是 GenshinMinecraft
 
 买个耳机能送一堆大大小小的袋子、一个三模手柄 (鬼知道谁家杂牌电子垃圾，丢闲鱼了)、一堆自产自推的谷子、周边、贴片、贴纸
 
-![alt text](IMG_20261212_105017_compressed.jpeg)
+![](IMG_20261212_105017_compressed.jpeg)
 
 > 肯定不止这么点，我只能翻出来这么多了
 
@@ -631,11 +630,11 @@ BTW 我付款之前都不知道有这么多东西给我，拿了最左边两个�
 
 单个的键帽肯定是要放 Esc 键上面的，刚好键盘也换了新键帽，遂购之
 
-![alt text](image-13.png)
+![](image-13.png)
 
 询问工作人员才知道，这 BYD 要从其微信小程序下单，而且还是要物流的，不是现场直接买，给我气笑了
 
-![alt text](image-14.png)
+![](image-14.png)
 
 不过无伤大雅，回到家就能拿到了
 
@@ -643,7 +642,7 @@ BTW 我付款之前都不知道有这么多东西给我，拿了最左边两个�
 
 轻装上阵的我被迫提着一个超大的天选姬走来走去，移速 Debuff 这一块
 
-![alt text](IMG_20261212_110535_compressed.jpeg)
+![](IMG_20261212_110535_compressed.jpeg)
 
 到底是谁想出来的，买自己想要的周边要等物流，附赠的礼品现场给的...
 
@@ -651,7 +650,7 @@ BTW 我付款之前都不知道有这么多东西给我，拿了最左边两个�
 
 最 TM 好笑的来了，我收到货后将键帽满心欢喜地放到键盘上——**他是松的**
 
-![alt text](12月5日(2).gif)
+![](12月5日(2).gif)
 
 这么好看的一个东西只能当摆件而不能用到键盘上
 
@@ -673,13 +672,13 @@ BTW 我付款之前都不知道有这么多东西给我，拿了最左边两个�
 
 然后经过一些有的没的活动，就能打卡抽奖了 
 
-![alt text](IMG_20261212_112757_compressed.jpeg)
+![](IMG_20261212_112757_compressed.jpeg)
 
 最差的奖品也是一张小透卡，高点的还有铁片、镭射票和手办——我都不敢想有多少倒狗和黄牛会重复参与活动然后倒卖奖品，成本极低
 
 不过我就走了两趟，买了两瓶芬达当水喝，拿了两张小透卡跑路了
 
-![alt text](IMG_20261212_113041_compressed.jpeg)
+![](IMG_20261212_113041_compressed.jpeg)
 
 我同行的朋友买了一堆，至少每人三四瓶，都有或多或少的小奖品
 
@@ -689,7 +688,7 @@ BTW 我付款之前都不知道有这么多东西给我，拿了最左边两个�
 
 其他就是一些不值一提的了，一堆立牌，一堆小玩意，还有一个**小小**的**大豆泥** *(?)*
 
-![alt text](IMG_20260720_190243_compressed.jpeg)
+![](IMG_20260720_190243_compressed.jpeg)
 
 总计应该是不到 1K 的，都可以当做小摆件
 
@@ -768,7 +767,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 就晚了几秒钟，UID 已经来到了 100119918 十万大关了
 
-![alt text](CD4D3E23-C318-4A9F-A8FB-05B2454B8E6A.png)
+![](CD4D3E23-C318-4A9F-A8FB-05B2454B8E6A.png)
 
 比起那些一位数两位数的 UID，我这 UID 也挺好记的 *(笑)*
 
@@ -778,7 +777,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 社交这方面，做的还行
 
-![alt text](Screenshot_2026-12-07-00-12-15-202_com.miHoYo.Planet_compressed.jpeg)
+![](Screenshot_2026-12-07-00-12-15-202_com.miHoYo.Planet_compressed.jpeg)
 
 我知道它融了一堆游戏，首当其冲就是「动物森友会」，我也玩过一个月，不过还是更适合中国宝宝体质的国产游戏玩起来有乐子
 
@@ -796,7 +795,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 综上，打官匹还有箱子拿，还能换点游戏
 
-![alt text](image-15.png)
+![](image-15.png)
 
 去年游戏时长的数字是 450H，一整年只有 180H+，太少了还是
 
@@ -814,15 +813,15 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 最后附上一点来自 Steam 年度总结的小图
 
-![alt text](image-16.png)
+![](image-16.png)
 
 > 成就有一千多个都是「这是谐音梗」刷的
 
-![alt text](image-17.png)
+![](image-17.png)
 
 > CS 启动器
 
-![alt text](image-18.png)
+![](image-18.png)
 
 > 有的时候是真的闲
 
@@ -837,11 +836,11 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 #### CL
 游戏方面没什么好歌，甚至我还在收藏很久以前的 Gal 配乐 (CL 我真的是每次推荐都点收藏)
 
-![alt text](image-5.png)
+![](image-5.png)
 
 真要说今年爱听的游戏相关音乐，我选来自「Clanned」的[「東風 -Tempo Up-」](https://music.163.com/#/song?id=22707018)，虽然我绝非今年才来听这首歌
 
-![alt text](image-6.png)
+![](image-6.png)
 
 整曲还是比较欢快的，CL 游戏中穿插了非常多版本的「東風」，其他变奏都略显悲伤
 
@@ -855,7 +854,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 其中我最爱的一首就是[「小小的光 This Little Light of Mine」](https://music.163.com/song?id=1492275687)，真的是巅峰
 
-![alt text](F85CADF6-C952-451A-96C9-0D362AA947CF.png)
+![](F85CADF6-C952-451A-96C9-0D362AA947CF.png)
 
 #### 其他
 
@@ -893,7 +892,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 同时，S01 / S02 的很多插曲 / 角色曲也具有十分鲜明随着剧情走的特色，也是鲜有的。所以我会对这番评价如此之高。颇有当年「CITY」风范，但仍不及
 
-![alt text](image-22.png)
+![](image-22.png)
 
 > 其实还有更多的，但是太乱了
 
@@ -943,15 +942,15 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 今年两大挚爱的国语歌手分别是 `孙燕姿` 与 `陈粒`，收藏了非常多她们的歌曲
 
-![alt text](image-19.png)
+![](image-19.png)
 
-![alt text](image-20.png)
+![](image-20.png)
 
 孙燕姿的**旋律**非常之好，牛逼炸了；而陈粒刚好相反，旋律不突出，**人声**嗓音绝了
 
 当然，还有我们家解解，必不可少的
 
-![alt text](image-21.png)
+![](image-21.png)
 
 > 「来自天堂的魔鬼」重回 2018
 
@@ -1015,7 +1014,7 @@ TODO
 
 ### 正相反的你与我
 
-![alt text](image-23.png)
+![](image-23.png)
 
 **纯爱天花板**之一，与其并列的是「龙与虎」与「不要欺负我，长瀞同学」
 
@@ -1035,7 +1034,7 @@ TODO
 
 ### 龙与虎
 
-![alt text](image-24.png)
+![](image-24.png)
 
 又是一部，因为一首歌，看完了整部番剧的番剧
 
@@ -1051,7 +1050,7 @@ TODO
 
 至今，我的电脑上下屏壁纸至少有一个是**逢坂大河**
 
-![alt text](image-25.png)
+![](image-25.png)
 
 > 这个电脑布局我已经用了几百年了
 
@@ -1063,7 +1062,7 @@ TODO
 
 今年的技术栈:
 
-![alt text](image-26.png)
+![](image-26.png)
 
 > Rust 占比超过了 50% 啊
 
@@ -1071,7 +1070,7 @@ TODO
 
 热力图主要集中在前半年:
 
-![alt text](image-27.png)
+![](image-27.png)
 
 ### NodeGet
 
@@ -1079,7 +1078,7 @@ TODO
 
 我的博客中也有许多相关内容:
 
-![alt text](image-28.png)
+![](image-28.png)
 
 简单来说，NodeGet 类似于 Komari / Nezha，是一个功能更强，拓展性更好，更优性能的监控服务
 
@@ -1115,5 +1114,5 @@ TODO
 
 完了，去年我还想写点东西，今年是啥都没动过啊，没什么好项目...
 
-![alt text](image-29.png)
+![](image-29.png)
 
