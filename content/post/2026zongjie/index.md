@@ -28,9 +28,13 @@ Hi，这里是 GenshinMinecraft
 你可以通过下面的方式找到我:
 
 - Github: https://github.com/GenshinMinecraft
+  ![alt text](image-30.png)
 - Telegram: https://t.me/C1oudF1are
+  ![alt text](image-31.png)
 - Telegram Channel: https://t.me/we_love_opensource
+  ![alt text](image-32.png)
 - My Blog: https://genmin.icu
+  ![alt text](image-33.png)
 - E-mail: gm@highp.ing
 
 - Nodeseek: https://www.nodeseek.com/space/9617#/general
