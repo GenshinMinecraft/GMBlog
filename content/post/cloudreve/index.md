@@ -37,7 +37,7 @@ Cloudreve 也不是什么新玩意了，就不过多介绍了
 
 记住这里，留意下，这里填写的就是等会使用的 Workers 的域名
 
-![IMG_20240527_214124_048.jpg](https://img.genmin.icu/p/cloudreve/IMG_20240527_214124_048.jpg)
+![](https://img.genmin.icu/p/cloudreve/IMG_20240527_214124_048.jpg)
 
 目前可以先不管
 
@@ -106,7 +106,7 @@ PS: *不建议使用顶级域名，建议二级，顶级域名有 Cname 拉平*
 
 ## 编辑反代 IP
 
-![IMG_20240527_214124_048.jpg](https://img.genmin.icu/p/cloudreve/IMG_20240527_214124_048.jpg)
+![](https://img.genmin.icu/p/cloudreve/IMG_20240527_214124_048.jpg)
 
 还记得这里吗，将其改为反代的地址即可，以后所有的下载请求都会走反代了
 

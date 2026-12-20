@@ -55,7 +55,7 @@ Press [Enter] when you are done
 
 用浏览器打开其中的链接以登录
 
-![alt text](https://img.genmin.icu/p/bypy/image.png)
+![](https://img.genmin.icu/p/bypy/image.png)
 
 登录完后获取授权码，粘贴到终端并回车以继续
 

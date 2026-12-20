@@ -81,7 +81,7 @@ wget -O ./rsbench "https://ghfast.top/https://github.com/rsbench/rsbench/release
 
 INFO:
 
-![1.png](https://img.genmin.icu/p/rsbench/1.png)
+![](https://img.genmin.icu/p/rsbench/1.png)
 
 BENCH:
 

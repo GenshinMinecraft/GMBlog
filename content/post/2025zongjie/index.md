@@ -48,7 +48,7 @@ categories:
 今年的开源项目非常少，能拿得出手的只有几个:
 
 - [Komari-monitor-rs](https://github.com/GenshinMinecraft/komari-monitor-rs): 一个高性能的第三方 Komari 客户端
-    ![komari-monitor-rs](https://socialify.git.ci/GenshinMinecraft/komari-monitor-rs/image?custom_description=Komari+%E7%AC%AC%E4%B8%89%E6%96%B9+Agent+%7C+%E9%AB%98%E6%80%A7%E8%83%BD&description=1&font=KoHo&forks=1&issues=1&language=1&name=1&owner=1&pattern=Floating+Cogs&pulls=1&stargazers=1&theme=Auto)
+    ![](https://socialify.git.ci/GenshinMinecraft/komari-monitor-rs/image?custom_description=Komari+%E7%AC%AC%E4%B8%89%E6%96%B9+Agent+%7C+%E9%AB%98%E6%80%A7%E8%83%BD&description=1&font=KoHo&forks=1&issues=1&language=1&name=1&owner=1&pattern=Floating+Cogs&pulls=1&stargazers=1&theme=Auto)
 - [komari-tg-bot](https://github.com/GenshinMinecraft/komari-tg-bot): 最为广泛使用的 Komari Telegram 信息获取 Bot (自称)，目前在 [Komari 官方群组](https://t.me/komari_monitor)被使用
 - [komari-agent-for-esp8266-arduinoc](https://github.com/GenshinMinecraft/komari-agent-for-esp8266-arduinoc): 顾名思义，在 ESP 8266 上的 Komari Agent，整活项目，博文位于 [这里](https://genmin.icu/p/esp8266-komari-agent/)
 
@@ -109,7 +109,7 @@ categories:
 
 还有，附上我的 Bilibili 2025 番剧排行
 
-![alt text](https://img.genmin.icu/p/2025zongjie/image.png)
+![](https://img.genmin.icu/p/2025zongjie/image.png)
 
 ## 游戏
 
@@ -117,7 +117,7 @@ categories:
 
 暑假的时候每天五排，一开学全去打瓦了，mmp，导致我的 CS2 游戏时长只有 450H
 
-![alt text](https://img.genmin.icu/p/2025zongjie/image-1.png)
+![](https://img.genmin.icu/p/2025zongjie/image-1.png)
 
 然后推了几部 GalGame
 
@@ -186,7 +186,7 @@ Netease Link: <https://music.163.com/playlist?id=7308249639>
 - [「恋人不行」 - 毫无头绪](https://music.163.com/#/song?id=2725549814)
 - [「美食广场见」 - 相伴左右](https://music.163.com/#/song?id=2726952879)
 - 「CITY」 全系列
-  ![alt text](https://img.genmin.icu/p/2025zongjie/image-2.png)
+  ![](https://img.genmin.icu/p/2025zongjie/image-2.png)
 
 懒得列了，太多了
 

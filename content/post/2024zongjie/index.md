@@ -32,7 +32,7 @@ categories:
 
 ## 编程、Rust与开源
 
-![alt text](https://img.genmin.icu/p/2024zongjie/image.png)
+![](https://img.genmin.icu/p/2024zongjie/image.png)
 
 ### 启程
 
@@ -112,7 +112,7 @@ WE LOVE OPEN-SOURCE -- Arduino
 
 ### 关于我转生变成史莱姆这档事
 
-![alt text](https://img.genmin.icu/p/2024zongjie/B93FE55E-C14B-4EB9-A3BB-637131135FC6.png)
+![](https://img.genmin.icu/p/2024zongjie/B93FE55E-C14B-4EB9-A3BB-637131135FC6.png)
 
 这很异世界，很普通且平常，看的原因是见到了一本小说，于是就去看了全部
 
@@ -120,7 +120,7 @@ WE LOVE OPEN-SOURCE -- Arduino
 
 ### 为美好的世界献上祝福
 
-![alt text](https://img.genmin.icu/p/2024zongjie/image-1.png)
+![](https://img.genmin.icu/p/2024zongjie/image-1.png)
 
 Konosuba~~
 
@@ -132,7 +132,7 @@ Konosuba~~
 
 ### 16bit的感动
 
-![alt text](https://img.genmin.icu/p/2024zongjie/52147996-359F-496A-A10E-3D236F411FAF.png)
+![](https://img.genmin.icu/p/2024zongjie/52147996-359F-496A-A10E-3D236F411FAF.png)
 
 其题材注定了它小众的命运
 
@@ -212,7 +212,7 @@ OP 特洗脑，~~跳绳的时候可以心里默唱掌控节奏~~
 
 ### 关于养猫我一直是新手
 
-![alt text](https://img.genmin.icu/p/2024zongjie/810D4620-8666-483C-B0A7-6494A901E594.png)
+![](https://img.genmin.icu/p/2024zongjie/810D4620-8666-483C-B0A7-6494A901E594.png)
 
 治愈，第一印象是眼睛画的非常潦草
 
@@ -240,7 +240,7 @@ OP 特洗脑，~~跳绳的时候可以心里默唱掌控节奏~~
 
 ### 搞姬日常
 
-![alt text](https://img.genmin.icu/p/2024zongjie/image-2.png)
+![](https://img.genmin.icu/p/2024zongjie/image-2.png)
 
 什么鬼？老作品逆大天
 

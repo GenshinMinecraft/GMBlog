@@ -25,7 +25,7 @@ categories:
 
 ## 配置
 
-![alt text](https://genmin.icu/p/macandwin/image_editor_1790267942822.jpg)
+![](https://genmin.icu/p/macandwin/image_editor_1790267942822.jpg)
 
 很不幸，好像我从未拍摄过这台电脑的正脸照片，只好用下闲鱼贩子的了
 
@@ -38,21 +38,21 @@ categories:
 
 很可惜，橙色并不是很好，A 面与边角都有磕碰划痕，但是没有伤及任何功能
 
-![alt text](https://genmin.icu/p/macandwin/image.png)
+![](https://genmin.icu/p/macandwin/image.png)
 
 ## 买与卖
 
 我是在 2026.04.22 在闲鱼以 5938 RMB 找贩子拿的，在当时算是合理价格
 
-![alt text](https://genmin.icu/p/macandwin/image-1.png)
+![](https://genmin.icu/p/macandwin/image-1.png)
 
 然后在大约 2026.07.31 在🐎二手群找到了卖家卖掉的，以 5660 RMB 的价格
 
-![alt text](https://genmin.icu/p/macandwin/F437CCD1-84E5-41AC-A581-7DAE8330CA21.png)
+![](https://genmin.icu/p/macandwin/F437CCD1-84E5-41AC-A581-7DAE8330CA21.png)
 
 发货前遗照:
 
-![alt text](https://genmin.icu/p/macandwin/48CB8061-DC12-4252-B813-AFCC7A858BAC.png)
+![](https://genmin.icu/p/macandwin/48CB8061-DC12-4252-B813-AFCC7A858BAC.png)
 
 278R 刚刚好用了 100 Days，相当于租用了，每天三块钱根本不亏
 
@@ -64,7 +64,7 @@ categories:
 
 2025 年的暑假买了台最顶配的 Legion R7000P，配的 5060+64G 内存，完全足够胜任我的游戏与日常工作
 
-![alt text](https://genmin.icu/p/macandwin/IMG_20260925_005304_compressed.jpeg)
+![](https://genmin.icu/p/macandwin/IMG_20260925_005304_compressed.jpeg)
 
 **她很好**，到了 2026 年的今天依然是很顶级的配置，但是我不是很喜欢她
 
@@ -140,7 +140,7 @@ ProMotion 真的是很牛逼，加上 MacOS 的神秘优化，和我用过的任
 
 拿到机器我做了个极度不可参考的测试，但是也足够表现出其性能之好了:
 
-![alt text](https://genmin.icu/p/macandwin/59438042-1684-462F-AF74-328624B3B365.png)
+![](https://genmin.icu/p/macandwin/59438042-1684-462F-AF74-328624B3B365.png)
 
 用这两台机器同时编译 NodeGet 项目，用时都为 2m 11s:
 
@@ -165,11 +165,11 @@ ProMotion 真的是很牛逼，加上 MacOS 的神秘优化，和我用过的任
 
 以前我的 Win 电脑网易云都不下载，但是我渐渐开始用 MBP + 网易云外放音乐:
 
-![alt text](https://genmin.icu/p/macandwin/0a7310d2-ad86-4620-9140-6ca729a5b047.jpg)
+![](https://genmin.icu/p/macandwin/0a7310d2-ad86-4620-9140-6ca729a5b047.jpg)
 
 (在同学家接音响，不过在我家一般都是直接用内置扬声器放)
 
-![alt text](https://genmin.icu/p/macandwin/Image_1790271330783_712.jpg)
+![](https://genmin.icu/p/macandwin/Image_1790271330783_712.jpg)
 
 (同学家接投影，仍是内置扬声器播放)
 
@@ -203,7 +203,7 @@ emm，Mac 玩游戏在现在仍旧是一个具有 `精神病史` 的问题。不
 
 不过现在 Mac 玩游戏早就有一堆方案了，手游端游都有对应的模拟器 / 虚拟机 / 兼容层，包括但不限于 Win / 安卓 / iOS / Switch 等等等等，一些知名的模拟器十万年前都有 Apple Silicon 支持了
 
-![alt text](https://genmin.icu/p/macandwin/IMG_20260619_205228.jpg)
+![](https://genmin.icu/p/macandwin/IMG_20260619_205228.jpg)
 
 (我的一位朋友在用我的电脑跑 PD 虚拟机中的 Hades 1)
 
@@ -225,7 +225,7 @@ MBP 内置有散热，而且本身 Apple Silicon 发热也是众所周知的不�
 
 我带 MBP 出门最多的是去图书馆，确实也是因为她不需要太多的外设，最多的最多就是一根电源线，极度适合作为 BGM Player 和消息回复啥的工具
 
-![alt text](https://genmin.icu/p/macandwin/image-2.png)
+![](https://genmin.icu/p/macandwin/image-2.png)
 
 ## 为什么我要卖掉 Mac
 

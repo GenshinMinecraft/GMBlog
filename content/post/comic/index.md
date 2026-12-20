@@ -42,7 +42,7 @@ categories:
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%B9%B8%E8%BF%90%E6%98%9F#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image.png)
+![](https://img.genmin.icu/p/comic/image.png)
 
 **当之无愧的第一**，伟大无需多言
 
@@ -60,7 +60,7 @@ categories:
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%9D%9E%E4%BA%BA%E5%93%89)
 
-![alt text](https://img.genmin.icu/p/comic/image-1.png)
+![](https://img.genmin.icu/p/comic/image-1.png)
 
 也是我的国漫**入门**番，印象中很小的时候就开始看了
 
@@ -76,7 +76,7 @@ categories:
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%AD%94%E5%A5%B3%E4%B9%8B%E6%97%85#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image-2.png)
+![](https://img.genmin.icu/p/comic/image-2.png)
 
 本来我对这种东西从来不感兴趣，但因为某人，看了之后直接给这玩意排到第三了
 
@@ -94,7 +94,7 @@ categories:
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%97%A5%E5%B8%B8)
 
-![alt text](https://img.genmin.icu/p/comic/image-7.png)
+![](https://img.genmin.icu/p/comic/image-7.png)
 
 当之无愧的**日常搞笑**番，从名字也不难看出，但是剧情非常不日常就是了
 
@@ -104,7 +104,7 @@ categories:
 
 同样采用了一集分成多个小故事的编排，中间以角色的互动或者只是一个乱动的日常标识分割:
 
-![alt text](https://img.genmin.icu/p/comic/image-8.png)
+![](https://img.genmin.icu/p/comic/image-8.png)
 
 BTW，我们学校教室的 Wallpaper 还是阪本先生呢！
 
@@ -114,7 +114,7 @@ BTW，我们学校教室的 Wallpaper 还是阪本先生呢！
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%BD%BB%E9%9F%B3%E5%B0%91%E5%A5%B3)
 
-![alt text](https://img.genmin.icu/p/comic/image-3.png)
+![](https://img.genmin.icu/p/comic/image-3.png)
 
 ~~好了，终于到卖歌番了~~
 
@@ -135,7 +135,7 @@ BTW，我们学校教室的 Wallpaper 还是阪本先生呢！
 
 [萌娘百科][https://zh.moegirl.org.cn/%E7%99%BD%E7%AE%B1]
 
-![alt text](https://img.genmin.icu/p/comic/image-61.png)
+![](https://img.genmin.icu/p/comic/image-61.png)
 
 顶级飙车番，好久没吃过这么好的了
 
@@ -167,13 +167,13 @@ OVA 的 Exodus 和 三女 也是一点毛病没有
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%91%87%E6%9B%B3%E7%99%BE%E5%90%88#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image-5.png)
+![](https://img.genmin.icu/p/comic/image-5.png)
 
 ~~欸你这封面中间怎么是空白的啊？~~
 
 剧中的主角(?)[阿卡林](https://zh.moegirl.org.cn/%E8%B5%A4%E5%BA%A7%E7%81%AF%E9%87%8C)曾被当作 Bilibili 默认初始头像，对就是那个一堆虚线举着手那个:
 
-![alt text](https://img.genmin.icu/p/comic/image-6.png)
+![](https://img.genmin.icu/p/comic/image-6.png)
 
 剧情同样也非常日常、轻松(译名本来就是)、搞笑
 
@@ -193,7 +193,7 @@ OVA 的 Exodus 和 三女 也是一点毛病没有
 
 [萌娘百科](https://zh.moegirl.org.cn/CITY)
 
-![alt text](https://img.genmin.icu/p/comic/image-45.png)
+![](https://img.genmin.icu/p/comic/image-45.png)
 
 很牛逼的京阿尼回来了，最新力作延续其一贯传统，被看作是「日常」的续作
 
@@ -201,7 +201,7 @@ OVA 的 Exodus 和 三女 也是一点毛病没有
 
 歌曲特特特特好听，给你们展示一下:
 
-![alt text](https://img.genmin.icu/p/comic/image-46.png)
+![](https://img.genmin.icu/p/comic/image-46.png)
 
 牛逼在哪呢，就是很日常，非常日常
 
@@ -217,7 +217,7 @@ OVA 的 Exodus 和 三女 也是一点毛病没有
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%B9%B2%E7%89%A9%E5%A6%B9%EF%BC%81%E5%B0%8F%E5%9F%8B)
 
-![alt text](https://img.genmin.icu/p/comic/image-4.png)
+![](https://img.genmin.icu/p/comic/image-4.png)
 
 我的日漫启蒙者，第一部完整看完的日漫
 
@@ -239,7 +239,7 @@ OVA 的 Exodus 和 三女 也是一点毛病没有
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%91%87%E6%9B%B3%E9%9C%B2%E8%90%A5)
 
-![alt text](https://img.genmin.icu/p/comic/image-9.png)
+![](https://img.genmin.icu/p/comic/image-9.png)
 
 如果说`「悠哉日常大王」`是乡村生活宣传番，那`「摇曳露营」`就是日本旅游宣传番了
 
@@ -255,7 +255,7 @@ OP / ED 也属于一流级别，比如[`「So Precious」`](https://zh.moegirl.o
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%82%A0%E5%93%89%E6%97%A5%E5%B8%B8%E5%A4%A7%E7%8E%8B)
 
-![alt text](https://img.genmin.icu/p/comic/image-10.png)
+![](https://img.genmin.icu/p/comic/image-10.png)
 
 如果说`「摇曳露营」`是日本旅游宣传番，那`「悠哉日常大王」`就是乡村生活宣传番了 (似曾相识)
 
@@ -271,7 +271,7 @@ So, 短笛大魔王是单纯还是富有心机呢？
 
 [萌娘百科](https://mzh.moegirl.org.cn/%E7%BC%98%E4%B9%8B%E7%A9%BA)
 
-![alt text](https://img.genmin.icu/p/comic/image-52.png)
+![](https://img.genmin.icu/p/comic/image-52.png)
 
 和`「成神之日」`一样，都是一个晚上看完的番剧
 
@@ -291,7 +291,7 @@ So, 短笛大魔王是单纯还是富有心机呢？
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%BF%99%E4%B8%AA%E5%8C%BB%E5%B8%88%E8%B6%85%E9%BA%BB%E7%83%A6)
 
-![alt text](https://img.genmin.icu/p/comic/image-53.png)
+![](https://img.genmin.icu/p/comic/image-53.png)
 
 附图为 S01E08 15:10 处
 
@@ -316,7 +316,7 @@ So, 短笛大魔王是单纯还是富有心机呢？
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%BE%99%E4%B8%8E%E8%99%8E)
 
-![alt text](https://img.genmin.icu/p/comic/image-57.png)
+![](https://img.genmin.icu/p/comic/image-57.png)
 
 非常不错，人生以来第一次因为一首歌看完了整部番剧，就是 ED1 的 [香草与盐](https://music.163.com/#/song?id=22749247)
 唯一一部真正意义上没跳过过 OP / ED 的番
@@ -340,7 +340,7 @@ OP1 与 ED1 都挺顶级的，不过后面换 OP / ED 2 就略显一般了
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%9C%AB%E6%97%A5%E5%90%8E%E9%85%92%E5%BA%97)
 
-![alt text](https://img.genmin.icu/p/comic/image-58.png)
+![](https://img.genmin.icu/p/comic/image-58.png)
 
 首先 op 非常不错，很少听离调的歌
 
@@ -365,7 +365,7 @@ ed 水准明显不在线，所以这应该是我看过（短篇泡面番除外�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%B8%AD%E4%BA%8C%E7%97%85%E4%B9%9F%E8%A6%81%E8%B0%88%E6%81%8B%E7%88%B1%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-14.png)
+![](https://img.genmin.icu/p/comic/image-14.png)
 
 > 爆裂吧现实！粉碎吧精神！放逐这个世界！
 
@@ -379,7 +379,7 @@ ed 水准明显不在线，所以这应该是我看过（短篇泡面番除外�
 
 [萌娘百科](https://zh.moegirl.org.cn/zh-hans/NEW_GAME!#.E7.94.B5.E8.A7.86.E5.8A.A8.E7.94.BB)
 
-![alt text](https://img.genmin.icu/p/comic/image-30.png)
+![](https://img.genmin.icu/p/comic/image-30.png)
 
 ~~总之，想画 R18 直说~~
 
@@ -395,7 +395,7 @@ ed 水准明显不在线，所以这应该是我看过（短篇泡面番除外�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%AF%B7%E9%97%AE%E6%82%A8%E4%BB%8A%E5%A4%A9%E8%A6%81%E6%9D%A5%E7%82%B9%E5%85%94%E5%AD%90%E5%90%97%EF%BC%9F)
 
-![alt text](https://img.genmin.icu/p/comic/image-38.png)
+![](https://img.genmin.icu/p/comic/image-38.png)
 
 点兔太经典了，治愈番代表，入门必刷之一
 
@@ -407,7 +407,7 @@ ed 水准明显不在线，所以这应该是我看过（短篇泡面番除外�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%80%BB%E4%B9%8B%E5%B0%B1%E6%98%AF%E9%9D%9E%E5%B8%B8%E5%8F%AF%E7%88%B1#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image-40.png)
+![](https://img.genmin.icu/p/comic/image-40.png)
 
 也是入坑作的级别，恋爱经典
 
@@ -421,7 +421,7 @@ S01 OP [「恋のうた」](https://www.bilibili.com/video/BV1Xi4y1j7gQ) 直接�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%B0%8F%E6%9E%97%E5%AE%B6%E7%9A%84%E9%BE%99%E5%A5%B3%E4%BB%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-21.png)
+![](https://img.genmin.icu/p/comic/image-21.png)
 
 日常搞笑，但又有点战斗
 
@@ -437,7 +437,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%BE%B5%E7%95%A5%EF%BC%81%E4%B9%8C%E8%B4%BC%E5%A8%98)
 
-![alt text](https://img.genmin.icu/p/comic/image-29.png)
+![](https://img.genmin.icu/p/comic/image-29.png)
 
 一部番剧集齐了所有日常要素*的说*
 
@@ -455,7 +455,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%BE%8E%E9%A3%9F%E5%B9%BF%E5%9C%BA%E9%87%8C%E7%9A%84%E5%A5%B3%E9%AB%98%E4%B8%AD%E7%94%9F%E4%BB%AC%E5%9C%A8%E8%AF%B4%E5%95%A5%E3%80%82)
 
-![alt text](https://img.genmin.icu/p/comic/image-48.png)
+![](https://img.genmin.icu/p/comic/image-48.png)
 
 很可爱啊，图为喷出 CloudFlare 的场景
 
@@ -475,7 +475,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%88%B1%E6%9D%80%E5%AE%9D%E8%B4%9D)
 
-![alt text](https://img.genmin.icu/p/comic/image-49.png)
+![](https://img.genmin.icu/p/comic/image-49.png)
 
 经典的 `没头脑与不高兴` 风格作品，漫才极致
 
@@ -493,7 +493,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%B2%81%E6%9C%88%E6%B5%81%E9%80%9D%E9%A5%AD%E8%8F%9C%E4%BE%9D%E6%97%A7%E7%BE%8E%E5%91%B3)
 
-![alt text](https://img.genmin.icu/p/comic/image-51.png)
+![](https://img.genmin.icu/p/comic/image-51.png)
 
 「悠哉日常大王」原班人马，原创番剧
 
@@ -507,7 +507,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%89%8D%E8%BE%88%E6%98%AF%E4%BC%AA%E5%A8%98)
 
-![alt text](https://img.genmin.icu/p/comic/image-34.png)
+![](https://img.genmin.icu/p/comic/image-34.png)
 
 看似只有俩？不不不，实则有仨
 
@@ -531,7 +531,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%A8%B1Trick)
 
-![alt text](https://img.genmin.icu/p/comic/image-50.png)
+![](https://img.genmin.icu/p/comic/image-50.png)
 
 六个人，有三对，特别硬核，非百合爱好者请退场
 
@@ -545,7 +545,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%B8%BA%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%96%E7%95%8C%E7%8C%AE%E4%B8%8A%E7%A5%9D%E7%A6%8F%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-15.png)
+![](https://img.genmin.icu/p/comic/image-15.png)
 
 这算什么？抖M、中二病、废柴男主、脑残女神的日常吗？
 
@@ -565,7 +565,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%A4%A9%E4%BD%BF%E9%99%8D%E4%B8%B4%E5%88%B0%E4%BA%86%E6%88%91%E8%BA%AB%E8%BE%B9%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-20.png)
+![](https://img.genmin.icu/p/comic/image-20.png)
 
 纯狱风，萝莉控最爱，已经准备好 110 了
 
@@ -579,7 +579,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/Blend%C2%B7S)
 
-![alt text](https://img.genmin.icu/p/comic/image-43.png)
+![](https://img.genmin.icu/p/comic/image-43.png)
 
 常被称为「抖S咖啡厅」/「属性咖啡厅」，著名的`S属性大爆发`就源自这里
 
@@ -597,7 +597,7 @@ s01 OP [`「青空狂想曲」`](https://zh.moegirl.org.cn/%E9%9D%92%E7%A9%BA%E7
 
 [萌娘百科](https://zh.moegirl.org.cn/zh-hans/%E4%B8%8D%E8%A6%81%E6%AC%BA%E8%B4%9F%E6%88%91%EF%BC%8C%E9%95%BF%E7%80%9E%E5%90%8C%E5%AD%A6)
 
-![alt text](https://img.genmin.icu/p/comic/image-33.png)
+![](https://img.genmin.icu/p/comic/image-33.png)
 
 挖去还有艾斯爱慕
 
@@ -613,7 +613,7 @@ OP / ED 忘了，下一个
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%9A%94%E5%A3%81%E7%9A%84%E5%90%B8%E8%A1%80%E9%AC%BC%E7%BE%8E%E7%9C%89)
 
-![alt text](https://img.genmin.icu/p/comic/image-60.png)
+![](https://img.genmin.icu/p/comic/image-60.png)
 
 不知道为什么，几个月之前看的但是一直忘了写
 
@@ -631,7 +631,7 @@ OP / ED 忘了，下一个
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%88%91%E4%B8%8D%E5%8F%97%E6%AC%A2%E8%BF%8E%EF%BC%8C%E6%80%8E%E4%B9%88%E6%83%B3%E9%83%BD%E6%98%AF%E4%BD%A0%E4%BB%AC%E7%9A%84%E9%94%99%EF%BC%81#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](image-41.png)
+![](image-41.png)
 
 丧女也很经典啦，不过据说到后期了之后成为万雌王了，但不在动画内
 
@@ -645,7 +645,7 @@ OP / ED 忘了，下一个
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%A6%BB%E5%AD%90%E5%8F%98%E6%88%90%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%80%82)
 
-![alt text](https://img.genmin.icu/p/comic/image-39.png)
+![](https://img.genmin.icu/p/comic/image-39.png)
 
 漫画、真人剧都获得了非常高的评价，但是动漫有点一言难尽，节奏过快
 
@@ -677,7 +677,7 @@ OP / ED 忘了，下一个
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%80%95%E7%97%9B%E7%9A%84%E6%88%91%EF%BC%8C%E6%8A%8A%E9%98%B2%E5%BE%A1%E5%8A%9B%E7%82%B9%E6%BB%A1%E5%B0%B1%E5%AF%B9%E4%BA%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-22.png)
+![](https://img.genmin.icu/p/comic/image-22.png)
 
 盾娘嘛，萌就好了
 
@@ -691,7 +691,7 @@ OP / ED 已经忘得差不多了，不做评价
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%A1%97%E8%A7%92%E9%AD%94%E6%97%8F)
 
-![alt text](https://img.genmin.icu/p/comic/image-62.png)
+![](https://img.genmin.icu/p/comic/image-62.png)
 
 公式化但是公式化满分
 
@@ -715,7 +715,7 @@ OP / ED 已经忘得差不多了，不做评价
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%85%B3%E4%BA%8E%E6%88%91%E8%BD%AC%E7%94%9F%E5%8F%98%E6%88%90%E5%8F%B2%E8%8E%B1%E5%A7%86%E8%BF%99%E6%A1%A3%E4%BA%8B#.E5.8A.A8.E7.94.BB.E7.89.88.E3.80.8A.E5.85.B3.E4.BA.8E.E6.88.91.E8.BD.AC.E7.94.9F.E5.8F.98.E6.88.90.E5.8F.B2.E8.8E.B1.E5.A7.86.E8.BF.99.E6.A1.A3.E4.BA.8B.E3.80.8B)
 
-![alt text](https://img.genmin.icu/p/comic/image-17.png)
+![](https://img.genmin.icu/p/comic/image-17.png)
 
 我愿称之为`开大会大王`，到了后期，打一次架开一次会，巅峰时刻一集里面开三个会
 
@@ -727,7 +727,7 @@ OP / ED 已经忘得差不多了，不做评价
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%88%AB%E5%BD%93%E6%AC%A7%E5%B0%BC%E9%85%B1%E4%BA%86%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-23.png)
+![](https://img.genmin.icu/p/comic/image-23.png)
 
 刻板印象+++，终于知道为什么一个个群友变成小南娘了，如果有这种药水请给我来十瓶
 
@@ -739,7 +739,7 @@ OP / ED 已经忘得差不多了，不做评价
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%88%91%E6%80%8E%E4%B9%88%E5%8F%AF%E8%83%BD%E6%88%90%E4%B8%BA%E4%BD%A0%E7%9A%84%E6%81%8B%E4%BA%BA%EF%BC%8C%E4%B8%8D%E8%A1%8C%E4%B8%8D%E8%A1%8C%EF%BC%81%EF%BC%88%E2%80%BB%E4%B8%8D%E6%98%AF%E4%B8%8D%E5%8F%AF%E8%83%BD%EF%BC%81%EF%BC%9F%EF%BC%89#.E5.87.BA.E7.89.88.E4.BF.A1.E6.81.AF)
 
-![alt text](https://img.genmin.icu/p/comic/image-47.png)
+![](https://img.genmin.icu/p/comic/image-47.png)
 
 女孩纸贴贴，~~片~~番剧情不错，值得一看
 
@@ -759,7 +759,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%BB%99%E7%8E%8B%E7%9A%84%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB)
 
-![alt text](https://img.genmin.icu/p/comic/image-24.png)
+![](https://img.genmin.icu/p/comic/image-24.png)
 
 唯一一部算是能看的长国漫，虽然有我不怎么喜欢的战斗环节
 
@@ -786,7 +786,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%85%AC%E4%B8%BB%E5%A4%A7%E4%BA%BA%E7%9A%84%E2%80%9C%E6%8B%B7%E9%97%AE%E2%80%9D%E6%97%B6%E9%97%B4)
 
-![alt text](https://img.genmin.icu/p/comic/image-31.png)
+![](https://img.genmin.icu/p/comic/image-31.png)
 
 吃起来很可爱，不是，看起来很好吃
 
@@ -815,7 +815,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%B6%85%E6%97%B6%E7%A9%BA%E8%BE%89%E5%A4%9C%E5%A7%AC%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-54.png)
+![](https://img.genmin.icu/p/comic/image-54.png)
 
 第一感受是看 2D 动漫看多了（特别是上古 2D），一下子真不适应 NF 大制作这种高帧率
 
@@ -831,7 +831,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%BF%AB%E6%8A%8A%E6%88%91%E5%93%A5%E5%B8%A6%E8%B5%B0)
 
-![alt text](https://img.genmin.icu/p/comic/image-11.png)
+![](https://img.genmin.icu/p/comic/image-11.png)
 
 又是一部国漫啊，我曾在一个晚上给他 s01-s05 全看完了
 
@@ -843,7 +843,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%82%AA%E7%A5%9E%E4%B8%8E%E5%8E%A8%E4%BA%8C%E7%97%85%E5%B0%91%E5%A5%B3)
 
-![alt text](https://img.genmin.icu/p/comic/image-65.png)
+![](https://img.genmin.icu/p/comic/image-65.png)
 
 小邪神好渣啊
 
@@ -861,7 +861,7 @@ NextShine 补充: 结局可以预料，皆大欢喜呼呼
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%AD%A3%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E4%B8%8E%E6%88%91)
 
-![alt text](https://img.genmin.icu/p/comic/image-66.png)
+![](https://img.genmin.icu/p/comic/image-66.png)
 
 无功无过，很喜欢这种画风
 
@@ -893,7 +893,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 2026全年度的恋爱向番剧 top1，大抵是了
 
-![alt text](https://img.genmin.icu/p/comic/image-71.png)
+![](https://img.genmin.icu/p/comic/image-71.png)
 
 
 
@@ -901,7 +901,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%B8%8E%E7%8C%AB%E5%85%B1%E5%BA%A6%E7%9A%84%E5%A4%9C%E6%99%9A)
 
-![alt text](https://img.genmin.icu/p/comic/image-12.png)
+![](https://img.genmin.icu/p/comic/image-12.png)
 
 也叫`「与猫共度的夜晚」`
 
@@ -915,7 +915,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%B0%91%E5%B9%B4%E5%A5%B3%E4%BB%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-69.png)
+![](https://img.genmin.icu/p/comic/image-69.png)
 
 首先，这不是基腐，其次，他真可爱
 
@@ -938,7 +938,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%AE%87%E5%B4%8E%E9%85%B1%E6%83%B3%E8%A6%81%E7%8E%A9%E8%80%8D%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/0B25DFD5-CB0D-4FD6-BF6C-7104BCAAA991.png)
+![](https://img.genmin.icu/p/comic/0B25DFD5-CB0D-4FD6-BF6C-7104BCAAA991.png)
 
 很大，嗯很大
 
@@ -958,7 +958,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/zh-hans/%E5%9C%A8%E9%AD%94%E7%8E%8B%E5%9F%8E%E8%AF%B4%E6%99%9A%E5%AE%89)
 
-![alt text](https://img.genmin.icu/p/comic/image-32.png)
+![](https://img.genmin.icu/p/comic/image-32.png)
 
 个人感觉和「公主大人的“拷问”时间」差不多，但是比这玩意早多了
 
@@ -970,7 +970,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%A3%AE%E6%9E%97%E9%87%8C%E7%9A%84%E7%86%8A%E5%85%88%E7%94%9F%E3%80%81%E5%86%AC%E7%9C%A0%E4%B8%AD%E3%80%82)
 
-![alt text](https://img.genmin.icu/p/comic/image-70.png)
+![](https://img.genmin.icu/p/comic/image-70.png)
 
 好甜，女同学推荐的，爆赞
 
@@ -987,7 +987,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%8C%AA%E8%82%9D%E5%80%92%E6%98%AF%E7%83%AD%E7%83%AD%E5%86%8D%E5%90%83%E5%95%8A)
 
-![alt text](https://img.genmin.icu/p/comic/telegram-cloud-photo-size-5-6109643914491924232-w.jpg)
+![](https://img.genmin.icu/p/comic/telegram-cloud-photo-size-5-6109643914491924232-w.jpg)
 
 说实话这部番剧有点出乎意料，看到的是豆瓣这种平台评分 5.0，当成消磨时间的来看的
 
@@ -1012,7 +1012,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%AD%A4%E7%8B%AC%E6%91%87%E6%BB%9A%EF%BC%81)
 
-![alt text](https://img.genmin.icu/p/comic/image-42.png)
+![](https://img.genmin.icu/p/comic/image-42.png)
 
 比起「孤独摇滚！」，我还是喜欢 K-on
 
@@ -1028,7 +1028,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%93%81%E9%85%92%E8%A6%81%E5%9C%A8%E6%88%90%E4%B8%BA%E5%A4%AB%E5%A6%BB%E5%90%8E)
 
-![alt text](https://img.genmin.icu/p/comic/image-35.png)
+![](https://img.genmin.icu/p/comic/image-35.png)
 
 挺有趣的一个短漫，算是最近看过的精品
 
@@ -1042,7 +1042,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E5%B0%8F%E5%9C%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-16.png)
+![](https://img.genmin.icu/p/comic/image-16.png)
 
 不要被这图骗了，这是纯致郁番
 
@@ -1056,7 +1056,7 @@ btw 它的ed给我一种「小城日常」的 ed 的感觉，而且我超超超�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%94%B5%E5%99%A8%E5%B0%91%E5%A5%B3)
 
-![alt text](https://img.genmin.icu/p/comic/image-13.png)
+![](https://img.genmin.icu/p/comic/image-13.png)
 
 原创漫画，于 2023 播出
 
@@ -1074,7 +1074,7 @@ OP / ED 也非常鲜活，属于可以加入歌单级别
 
 [萌娘百科](https://zh.moegirl.org.cn/Mono)
 
-![alt text](https://img.genmin.icu/p/comic/image-44.png)
+![](https://img.genmin.icu/p/comic/image-44.png)
 
 「摇曳露营△」作者的最新力作，我愿称之为「摇曳露营△」S04，非常多 Neta 来自「摇曳露营△」
 
@@ -1090,7 +1090,7 @@ OP / ED 也非常鲜活，属于可以加入歌单级别
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%BC%AB%E7%94%BB%E5%AE%B6%E4%B8%8E%E5%8A%A9%E6%89%8B)
 
-![alt text](https://img.genmin.icu/p/comic/image-56.png)
+![](https://img.genmin.icu/p/comic/image-56.png)
 
 考试前一天看了下「漫画家与助手们」，非常不错的一个休闲泡面番
 
@@ -1108,7 +1108,7 @@ OP / ED 也非常鲜活，属于可以加入歌单级别
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%AE%85%E9%A5%AE%E3%80%82)
 
-![alt text](https://img.genmin.icu/p/comic/image-59.png)
+![](https://img.genmin.icu/p/comic/image-59.png)
 
 心目中最正常最理所当然的 介绍一种事物的 番剧
 
@@ -1126,7 +1126,7 @@ OP / ED 也非常鲜活，属于可以加入歌单级别
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%8F%88%E7%99%BE%E7%92%83%E7%9A%84%E5%A0%95%E8%90%BD)
 
-![alt text](https://img.genmin.icu/p/comic/image-64.png)
+![](https://img.genmin.icu/p/comic/image-64.png)
 
 额，1031 +小埋 既视感 （2017盛产这类番剧啊）
 
@@ -1144,7 +1144,7 @@ OP / ED 听一遍够了，没啥意思
 
 [萌娘百科](https://zh.moegirl.org.cn/%E8%B4%AB%E4%B9%8F%E7%A5%9E%E6%9D%A5%E4%BA%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-63.png)
+![](https://img.genmin.icu/p/comic/image-63.png)
 
 歌曲 OK，人设 OK，剧情能看，画风看久了习惯了，唯一缺点就是节奏
 
@@ -1161,7 +1161,7 @@ OP / ED 听一遍够了，没啥意思
 
 [萌娘百科](https://mzh.moegirl.org.cn/%E6%88%91%E5%86%B3%E5%AE%9A%E5%92%8C%E7%8F%AD%E4%B8%8A%E6%9C%80%E8%AE%A8%E5%8E%8C%E7%9A%84%E5%A5%B3%E7%94%9F%E7%BB%93%E5%A9%9A%E4%BA%86)
 
-![alt text](https://img.genmin.icu/p/comic/image-37.png)
+![](https://img.genmin.icu/p/comic/image-37.png)
 
 高开低走典型案例之一，但是除了最后两集都还好
 
@@ -1177,7 +1177,7 @@ OP / ED 听一遍够了，没啥意思
 
 [萌娘百科](https://zh.moegirl.org.cn/16bit%E7%9A%84%E6%84%9F%E5%8A%A8)
 
-![alt text](https://img.genmin.icu/p/comic/image-18.png)
+![](https://img.genmin.icu/p/comic/image-18.png)
 
 与原著相差较大
 
@@ -1225,7 +1225,7 @@ OP / ED 听一遍够了，没啥意思
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%88%91%E5%96%9C%E6%AC%A2%E7%9A%84%E5%A6%B9%E5%A6%B9%E4%B8%8D%E6%98%AF%E5%A6%B9%E5%A6%B9)
 
-![alt text](https://img.genmin.icu/p/comic/image-67.png)
+![](https://img.genmin.icu/p/comic/image-67.png)
 
 那啥，男主吊有毒，依旧无缘无故爱上我
 
@@ -1241,7 +1241,7 @@ InFact，我甚至都不知道我看的是修正版还是不是修正版，反�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E6%88%90%E7%A5%9E%E4%B9%8B%E6%97%A5)
 
-![alt text](https://img.genmin.icu/p/comic/image-25.png)
+![](https://img.genmin.icu/p/comic/image-25.png)
 
 不是 nm，你不是麻神吗？
 
@@ -1257,7 +1257,7 @@ InFact，我甚至都不知道我看的是修正版还是不是修正版，反�
 
 于 26.12.13
 
-![alt text](https://img.genmin.icu/p/comic/image-68.png)
+![](https://img.genmin.icu/p/comic/image-68.png)
 
 一个人不能以成败论英雄，败笔虽有，但是成功比败笔牛逼多了
 
@@ -1270,7 +1270,7 @@ InFact，我甚至都不知道我看的是修正版还是不是修正版，反�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E5%8C%97%E6%B5%B7%E9%81%93%E8%BE%A3%E5%A6%B9%E8%B4%BC%E6%8B%89%E5%8F%AF%E7%88%B1)
 
-![alt text](https://img.genmin.icu/p/comic/image-26.png)
+![](https://img.genmin.icu/p/comic/image-26.png)
 
 高开低走的典型表现，剧情老套，而且这玩意还是 2024 年的
 
@@ -1284,7 +1284,7 @@ InFact，我甚至都不知道我看的是修正版还是不是修正版，反�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E4%B8%8D%E6%97%B6%E8%BD%BB%E5%A3%B0%E5%9C%B0%E4%BB%A5%E4%BF%84%E8%AF%AD%E9%81%AE%E7%BE%9E%E7%9A%84%E9%82%BB%E5%BA%A7%E8%89%BE%E8%8E%89%E5%90%8C%E5%AD%A6#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image-27.png)
+![](https://img.genmin.icu/p/comic/image-27.png)
 
 掌声欢迎，这一看完下来不知道在干啥的番剧
 
@@ -1304,7 +1304,7 @@ InFact，我甚至都不知道我看的是修正版还是不是修正版，反�
 
 [萌娘百科](https://zh.moegirl.org.cn/%E7%94%B7%E5%A5%B3%E4%B9%8B%E9%97%B4%E5%AD%98%E5%9C%A8%E7%BA%AF%E5%8F%8B%E6%83%85%E5%90%97%EF%BC%9F%EF%BC%88%E4%B8%8D%EF%BC%8C%E4%B8%8D%E5%AD%98%E5%9C%A8%EF%BC%81%EF%BC%89#.E5.8A.A8.E7.94.BB.E7.89.88)
 
-![alt text](https://img.genmin.icu/p/comic/image-36.png)
+![](https://img.genmin.icu/p/comic/image-36.png)
 
 恭喜差评榜再添一位！
 

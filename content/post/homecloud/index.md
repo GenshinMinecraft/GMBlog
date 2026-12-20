@@ -82,7 +82,7 @@ categories:
 
 搭建过程很简单，就不教程了
 
-![Alist](https://img.genmin.icu/p/homecloud/IMG_20231201_202722_420.jpg)
+![](https://img.genmin.icu/p/homecloud/IMG_20231201_202722_420.jpg)
 
 对于 Alist 的使用上，我一般配合 [Rclone](https://rclone.org/) 进行使用，对于 Rclone 的各文章，请参阅[本博客的 Rclone Tag 食用](https://blog.c1oudf1are.eu.org/categories/rclone/)
 
@@ -110,11 +110,11 @@ Onedrive 用于储存一些**备份内容**，夸克因为其可以**转存 BT �
 
 所以现在来贴上最新版本测试的结果：
 
-![速度测试](https://img.genmin.icu/p/homecloud/IMG_20231201_203417_380.jpg)
-![延迟测试](https://img.genmin.icu/p/homecloud/IMG_20231201_203406_468.jpg)
-![拓扑测试](https://img.genmin.icu/p/homecloud/Topo2023-12-01T12-48-11.png)
+![](https://img.genmin.icu/p/homecloud/IMG_20231201_203417_380.jpg)
+![](https://img.genmin.icu/p/homecloud/IMG_20231201_203406_468.jpg)
+![](https://img.genmin.icu/p/homecloud/Topo2023-12-01T12-48-11.png)
 
-![超全流媒体(慎点开)](https://img.genmin.icu/p/homecloud/2023-12-01T12-46-02.png)
+![](https://img.genmin.icu/p/homecloud/2023-12-01T12-46-02.png)
 
 **碉堡了！** （雷总音
 
@@ -150,10 +150,10 @@ Cloudflare Tunnel 有如下的优点：
 
 所以全部使用 Docker 进行管理才是最有效的方法！
 
-![1Panel Main](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210647.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210647.png)
 
 也有非常多的基于 **Docker** 的应用
-![1Panel AppStore](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210803.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210803.png)
 
 而其他，对于服务器的管理，还是非常有帮助的
 
@@ -163,9 +163,9 @@ R4s 中所有的网站均由其**管理&反代**
 也就是本文章的头图 ~~（真的是想不到拿什么玩意当topic了~~
 [Gitea](https://about.gitea.com/) 是一个**开源**的 Git 服务，提供类似于 [GitHub](https://github.com) 的体验，但是其更私有化。且由 **Go** 语言进行开发，这确保了其**快速**的根本！
 
-![Gitea](https://img.genmin.icu/p/homecloud/IMG_20231126_121332_584.jpg)
+![](https://img.genmin.icu/p/homecloud/IMG_20231126_121332_584.jpg)
 
-![仓库界面](https://img.genmin.icu/p/homecloud/Screenshot_20231201-213850.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-213850.png)
 
 可以看到，与 GitHub 十分相似，他也提供了大部分**等同于 GitHub 的体验**，比如：
 - 兼容 GitHub 的 Workflow Runner(GitHub 叫 Action)
@@ -187,7 +187,7 @@ R4s 中所有的网站均由其**管理&反代**
 
 说实话没啥用，获取高音质音乐还需要**网易云音乐会员**，但是确实挺好玩~~（不是吗
 
-![@gxwzbot](https://img.genmin.icu/p/homecloud/IMG_20231201_214727_683.jpg)
+![](https://img.genmin.icu/p/homecloud/IMG_20231201_214727_683.jpg)
 
 *PS: 图中音乐为尼康战歌 《Welcome Home》*
 
@@ -204,9 +204,9 @@ R4s 中所有的网站均由其**管理&反代**
 
 为了体现他的高颜值，先来几张图：
 
-![主页](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220159.png)
-![歌手](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220313.png)
-![播放](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220328.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220159.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220313.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-220328.png)
 
 其支持的平台有:
 - Windows
@@ -226,7 +226,7 @@ R4s 中所有的网站均由其**管理&反代**
 
 我采用的 PHP 环境为：由 **1Panel** 安装的 **OpenResty**+**PHP8**
 
-![OneNav&Dark](https://img.genmin.icu/p/homecloud/Screenshot_20231204-201418.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231204-201418.png)
 
 我所采用的 OneNav 主题：[Dark](https://gitlab.com/mooe/dark)
 
@@ -237,7 +237,7 @@ R4s 中所有的网站均由其**管理&反代**
 
 但是以上所有的服务火力全开，占用也很低
 
-![Nezha Panel](https://img.genmin.icu/p/homecloud/IMG_20231204_202302_874.jpg)
+![](https://img.genmin.icu/p/homecloud/IMG_20231204_202302_874.jpg)
 
 这是以上的服务全部都在运行的情况（甚至还有一些没有写在这里的项目）
 
@@ -292,10 +292,10 @@ R4s 能耗比太牛逼了，跑上面那堆玩意功耗不过8w
 
 所以全部使用 Docker 进行管理才是最有效的方法！
 
-![1Panel Main](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210647.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210647.png)
 
 也有非常多的基于 **Docker** 的应用
-![1Panel AppStore](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210803.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231201-210803.png)
 
 而其他，对于服务器的管理，还是非常有帮助的
 
@@ -306,14 +306,14 @@ J3455 中所有的网站均由其**管理&反代**
 
 [Navidrome](https://github.com/navidrome/navidrome) 是一个**自托管式的，开源的，免费的**自建流媒体音乐服务（定语是不是有点多了
 
-![Navidrome](42e63ef0-8e1e-44e3-a7d2-4eafda8ba256_18c0978d2ac.png)
+![](42e63ef0-8e1e-44e3-a7d2-4eafda8ba256_18c0978d2ac.png)
 
 它**兼容与 Subsonic API**，也就意味着用于 Subsonic 的客户端都可以使用！
 
 话不多说，先来看看他 Web 的表现（客户端的在下面）
-![专辑](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205507.png)
-![专辑详情](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205516.png)
-![播放&歌词](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205540.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205507.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205516.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231204-205540.png)
 
 额，说实话，他的 Web 端表现的真的不是很惊艳，甚至感觉**很丑**
 
@@ -321,11 +321,11 @@ J3455 中所有的网站均由其**管理&反代**
 
 下面是安卓客户端 Symfonium：
 
-![主界面](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101054.png)
-![播放界面](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101113.png)
-![歌词界面](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101524.png)
-![专辑界面](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101135.png)
-![搜索界面](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101150.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101054.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101113.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101524.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101135.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231126-101150.png)
 
 **Navidrome** 的部署方法也在本博客中，详情请点击[这里](https://blog.c1oudf1are.eu.org/p/navidrome)
 
@@ -358,7 +358,7 @@ qbittorrent-nox -d
 默认的帐号密码均为 `admin`，请根据需要修改
 
 用户界面比较简单，仔细研究五分钟就能使用（其实和客户端版 qbittorrent 有啥区别啊
-![qbittorrent](https://img.genmin.icu/p/homecloud/Screenshot_20231204-212012.png)
+![](https://img.genmin.icu/p/homecloud/Screenshot_20231204-212012.png)
 
 
 ### 小结

@@ -24,9 +24,9 @@ categories:
 下面是优化前的样子:
 
 - blog.highp.ing:
-    ![alt text](https://img.genmin.icu/p/blogspeedup/51B8BD33-8A81-414C-B101-0447F06FA60A.png)
+    ![](https://img.genmin.icu/p/blogspeedup/51B8BD33-8A81-414C-B101-0447F06FA60A.png)
 - cf.c1oudf1are.eu.org
-    ![alt text](https://img.genmin.icu/p/blogspeedup/B748F6E4-7EEB-4F29-B4FB-804A5504A451.png)
+    ![](https://img.genmin.icu/p/blogspeedup/B748F6E4-7EEB-4F29-B4FB-804A5504A451.png)
 
 主要的问题在于移动主动屏蔽 Cloudflare 且 DNS 解析服务器位于境外，解析时间过长
 
@@ -70,11 +70,11 @@ DNS 使用的是 `阿里云` 国内 DNS 服务，应该会比 Cloudflare 好很�
 你可以使用下面任何一个域名来访问本博客:
 
 - <https://genmin.icu>: 主站，自动分流
-    ![alt text](https://img.genmin.icu/p/blogspeedup/520178B7-1875-4EAF-8AE6-0627526E6C8D.png)
+    ![](https://img.genmin.icu/p/blogspeedup/520178B7-1875-4EAF-8AE6-0627526E6C8D.png)
 - <https://cf.c1oudf1are.eu.org> / <https://blog.highp.ing>: Cloudflare 站点
-    ![alt text](https://img.genmin.icu/p/blogspeedup/B748F6E4-7EEB-4F29-B4FB-804A5504A451.png)
+    ![](https://img.genmin.icu/p/blogspeedup/B748F6E4-7EEB-4F29-B4FB-804A5504A451.png)
 - <https://c1oudf1are.eu.org>: High Ping CDN 站点
-    ![alt text](https://img.genmin.icu/p/blogspeedup/16AC1E93-63D5-4D69-9B3B-46011E6FFBBD.png)
+    ![](https://img.genmin.icu/p/blogspeedup/16AC1E93-63D5-4D69-9B3B-46011E6FFBBD.png)
 
 ## 小结
 

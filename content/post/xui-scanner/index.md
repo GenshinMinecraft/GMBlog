@@ -46,11 +46,11 @@ categories:
 
 比如 Azure 的 IP Ranges 就可以在其[官网下载中心](https://www.microsoft.com/en-us/download/details.aspx?id=56519)找到
 
-![Screenshot_20240127-200846.png](https://img.genmin.icu/p/xui-scanner/Screenshot_20240127-200846.png)
+![](https://img.genmin.icu/p/xui-scanner/Screenshot_20240127-200846.png)
 
 下载下来大概是这样的:
 
-![Screenshot_20240127-201014.png](https://img.genmin.icu/p/xui-scanner/Screenshot_20240127-201014.png)
+![](https://img.genmin.icu/p/xui-scanner/Screenshot_20240127-201014.png)
 
 先别急，要将 IPv4 的 Ranges 提取出来，我们采用 类Unix系统 下的 Grep 工具
 

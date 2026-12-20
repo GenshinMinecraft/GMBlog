@@ -37,27 +37,27 @@ categories:
 
 购买小埋 1.9R 虚拟主机后，进入产品详情界面: 
 
-![alt text](https://img.genmin.icu/p/phpblog/image-1.png)
+![](https://img.genmin.icu/p/phpblog/image-1.png)
 
 它会告诉我们密码以及登录链接，点击 `点我登录` 即可跳转到登录界面并输入账号密码即可
 
-![alt text](https://img.genmin.icu/p/phpblog/image-2.png)
+![](https://img.genmin.icu/p/phpblog/image-2.png)
 
 ### Dns 配置
 
 进入到入口，点击你设置的域名，比如我这里就是 `888880.top`
 
-![alt text](https://img.genmin.icu/p/phpblog/image-4.png)
+![](https://img.genmin.icu/p/phpblog/image-4.png)
 
 记好这串 IP 地址: 
 
-![alt text](https://img.genmin.icu/p/phpblog/image-5.png)
+![](https://img.genmin.icu/p/phpblog/image-5.png)
 
 我分配到的 IP 地址为: 74.50.84.66
 
 随后到你的域名注册/服务商，配置 DNS记录: 
 
-![alt text](https://img.genmin.icu/p/phpblog/image-6.png)
+![](https://img.genmin.icu/p/phpblog/image-6.png)
 
 这里使用最常见的 Cloudflare 作为演示，进入 Cloudflare 域名界面后，点击左侧栏目的 `DNS` 项目，添加记录
 
@@ -71,25 +71,25 @@ categories:
 
 最后，保持成这样的状态: 
 
-![alt text](https://img.genmin.icu/p/phpblog/image-7.png)
+![](https://img.genmin.icu/p/phpblog/image-7.png)
 
 当一切配置完成的时候，用浏览器打开你的域名，理论上就可以看到初始页面了！
 
-![alt text](https://img.genmin.icu/p/phpblog/image-8.png)
+![](https://img.genmin.icu/p/phpblog/image-8.png)
 
 ### 安装 WordPress
 
 还是回到刚才的界面，点击左上角的 `Quick Install App`
 
-![alt text](https://img.genmin.icu/p/phpblog/image-9.png)
+![](https://img.genmin.icu/p/phpblog/image-9.png)
 
 向下翻一下，找到 `WordPress`，点击其 `Setup`
 
-![alt text](https://img.genmin.icu/p/phpblog/image-10.png)
+![](https://img.genmin.icu/p/phpblog/image-10.png)
 
 看到那些输入栏了吗？不要害怕，很简单，我来一个个解释一下
 
-![alt text](https://img.genmin.icu/p/phpblog/image-11.png)
+![](https://img.genmin.icu/p/phpblog/image-11.png)
 
 - `Site Name`: 你站点的名字，也就是标题
 - `Wordpress Account Username`: 博客管理员账号名称
@@ -103,7 +103,7 @@ categories:
 
 完成填写: 
 
-![alt text](https://img.genmin.icu/p/phpblog/image-12.png)
+![](https://img.genmin.icu/p/phpblog/image-12.png)
 
 然后，点击右上角 `Save` 即可，等待一会就可以了！
 
@@ -117,7 +117,7 @@ categories:
 
 点击你所拥有的数据库，在这里设置一个密码，并记好用户名
 
-![alt text](https://img.genmin.icu/p/phpblog/image-14.png)
+![](https://img.genmin.icu/p/phpblog/image-14.png)
 
 比如我的用户名是 `qbqupihi_28521` (是下方小字部分，不是五位数字)
 
@@ -129,7 +129,7 @@ categories:
 
 第一次打开可能会出现关于 TLS 证书的问题，先忽略，后面再解决
 
-![alt text](https://img.genmin.icu/p/phpblog/image-15.png)
+![](https://img.genmin.icu/p/phpblog/image-15.png)
 
 点击 `继续前往xxx.xxx（不安全）` 即可
 
@@ -141,13 +141,13 @@ categories:
 
 #### 现在就开始
 
-![alt text](https://img.genmin.icu/p/phpblog/image-17.png)
+![](https://img.genmin.icu/p/phpblog/image-17.png)
 
 现在就开始！
 
 #### 填写数据库
 
-![alt text](https://img.genmin.icu/p/phpblog/image-18.png)
+![](https://img.genmin.icu/p/phpblog/image-18.png)
 
 这个时候就需要刚才的数据库信息了，数据库名以及密码都在上一步说明了
 
@@ -155,7 +155,7 @@ categories:
 
 #### 开始安装程序
 
-![alt text](https://img.genmin.icu/p/phpblog/image-19.png)
+![](https://img.genmin.icu/p/phpblog/image-19.png)
 
 如果你已经填写好数据库信息并提交，就可以正式进入安装程序
 
@@ -163,23 +163,23 @@ categories:
 
 #### 基本信息
 
-![alt text](https://img.genmin.icu/p/phpblog/image-20.png)
+![](https://img.genmin.icu/p/phpblog/image-20.png)
 
 这也是 `安装 WordPress` 那一步的信息，填入即可，最后一个搜索引擎不需要勾选，填写完点击 `安装 WordPress` 即可
 
-![alt text](https://img.genmin.icu/p/phpblog/image-21.png)
+![](https://img.genmin.icu/p/phpblog/image-21.png)
 
 这样就差不多了
 
 #### 安装完成
 
-![alt text](https://img.genmin.icu/p/phpblog/image-22.png)
+![](https://img.genmin.icu/p/phpblog/image-22.png)
 
 这样就算完成了！恭喜你，你已经迈出了重要的一步
 
 再次从浏览器访问你的域名，应该可以看见预设的界面，即代表安装成功:
 
-![alt text](https://img.genmin.icu/p/phpblog/image-23.png)
+![](https://img.genmin.icu/p/phpblog/image-23.png)
 
 ### 登陆管理后台
 
@@ -187,7 +187,7 @@ categories:
 
 填写刚才设置的 邮箱与密码
 
-![alt text](https://img.genmin.icu/p/phpblog/image-24.png)
+![](https://img.genmin.icu/p/phpblog/image-24.png)
 
 登录就可以前往 WordPress 的后台
 
@@ -195,17 +195,17 @@ categories:
 
 前往 外观-主题，建议切换为 `Twenty Twenty-Three` 主题，简洁大方，当然也有其他的主题供你选择
 
-![alt text](https://img.genmin.icu/p/phpblog/image-25.png)
+![](https://img.genmin.icu/p/phpblog/image-25.png)
 
 ### 写下第一篇博客
 
 前往 `文章-所有文章`，点击 `新增文章`，开始第一次写作吧！
 
-![alt text](https://img.genmin.icu/p/phpblog/image-26.png)
+![](https://img.genmin.icu/p/phpblog/image-26.png)
 
 这就是 WordPress 引以为傲的 区块编辑器，在这里你无需了解什么 Markdown 语法，都可以随心随意所见即所得、像编辑一篇 Word 文档一样编辑一篇博客
 
-![alt text](https://img.genmin.icu/p/phpblog/image-27.png)
+![](https://img.genmin.icu/p/phpblog/image-27.png)
 
 在这里，你可以插入包括但不限于以下的东西
 
@@ -229,7 +229,7 @@ categories:
 
 我写了一篇简单的博文，作为演示
 
-![alt text](https://img.genmin.icu/p/phpblog/image-28.png)
+![](https://img.genmin.icu/p/phpblog/image-28.png)
 
 编辑完成后，右上角发布就就算完成了！
 
@@ -237,7 +237,7 @@ categories:
 
 这样，你就可以在你的博客发布一篇文章了！
 
-![alt text](https://img.genmin.icu/p/phpblog/image-29.png)
+![](https://img.genmin.icu/p/phpblog/image-29.png)
 
 新手教程就到这里，接下来，请一步步探索 WordPress 的功能，毕竟刚才所说的仅是 WordPress 的九牛一毛，根本不值一提
 

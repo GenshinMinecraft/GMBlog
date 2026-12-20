@@ -24,7 +24,7 @@ Hi，这里是 GenshinMinecraft，NodeGet 后端已经没啥大改动了，所�
 
 现在是 26.4.30 22:37，明天就要发版，我已疲弊，此诚危急存亡之秋也
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image.png)
 
 问题不大，这就来了
 
@@ -50,11 +50,11 @@ NodeGet 的不仅是前后端分离，其前端也在正常情况下 (官方想�
 
 首先来到你的 Dashboard，来到左侧 `Token` -> `创建 Token`
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-1.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-1.png)
 
 对于一般的情况 (使用官方 StatusShow)，使用预设的 Visitor 权限模版即可
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-2.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-2.png)
 
 这个预设的 Token 提供了以下权限:
 
@@ -67,25 +67,25 @@ NodeGet 的不仅是前后端分离，其前端也在正常情况下 (官方想�
 
 随后创建 Token
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-3.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-3.png)
 
 你应该会看到一个这样的界面，复制其以备用
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-4.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-4.png)
 
 ## 一键部署
 
 点击此处以一键部署:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/NodeSeekDev/NodeGet-StatusShow&env=SITE_1,SITE_NAME,SITE_LOGO,SITE_FOOTER&envDescription=站点信息和主控连接&envLink=https://github.com/NodeSeekDev/NodeGet-StatusShow%23环境变量)
+[![](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/NodeSeekDev/NodeGet-StatusShow&env=SITE_1,SITE_NAME,SITE_LOGO,SITE_FOOTER&envDescription=站点信息和主控连接&envLink=https://github.com/NodeSeekDev/NodeGet-StatusShow%23环境变量)
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/NodeSeekDev/NodeGet-StatusShow)
+[![](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/NodeSeekDev/NodeGet-StatusShow)
 
 以 Cloudflare 为例，点击按钮后，选择你的帐号
 
 修改一下名称，点开高级设置，按照下面的规则添加环境变量
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-18.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-18.png)
 
 ```
 SITE_NAME = 狼牙的探针
@@ -105,7 +105,7 @@ SITE_2=name = "master-2",backend_url="wss://m2.example.com",token="xyz789"
 
 随后即可正常部署，部署成功右上角访问
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-19.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-19.png)
 
 ## 手动上传
 
@@ -113,11 +113,11 @@ SITE_2=name = "master-2",backend_url="wss://m2.example.com",token="xyz789"
 
 前往 <https://github.com/NodeSeekDev/NodeGet-StatusShow/releases> 下载最新构建
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-5.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-5.png)
 
 打开这个压缩包，解压并修改 `config.json` 文件
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-6.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-6.png)
 
 ```json
 {
@@ -148,38 +148,38 @@ SITE_2=name = "master-2",backend_url="wss://m2.example.com",token="xyz789"
 
 转到 Cloudflare Dashboard，`计算` -> `Workers 和 Pages` -> `创建应用程序`
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-7.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-7.png)
 
 `Upload Your Static Files`
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-8.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-8.png)
 
 直接将刚才修改后的压缩文件拖入框中
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-9.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-9.png)
 
 然后修改为自己喜欢的 Pages 域名前缀，部署即可
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-10.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-10.png)
 
 部署成功后，在主面板直接跳转到部署的网站即可
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-11.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-11.png)
 
 ## 绑定域名
 
 老生常谈，来到刚才的面板 `设置` -> `域和路由` -> `添加` -> `自定义域`
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-14.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-14.png)
 
 输入域名后，添加即可
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-15.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-15.png)
 
 ## 最终成果
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-12.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-12.png)
 
-![alt text](https://img.genmin.icu/p/nodeget-frontend/image-13.png)
+![](https://img.genmin.icu/p/nodeget-frontend/image-13.png)
 
 PS: 这只是对外展示的面板，真正管理面板功能更多，我自己是挺喜欢的。

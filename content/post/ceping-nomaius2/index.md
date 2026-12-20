@@ -290,11 +290,11 @@ Speedtest.net        932.24 Mbps     927.97 Mbps     5.11     0.0%
 
 ### 全球Ping(Itdog Ipv6)
 
-![9d5e76035db082f05260ff37d2cfffe3.png](https://i.miji.bid/2023/12/31/9d5e76035db082f05260ff37d2cfffe3.png)
+![](https://i.miji.bid/2023/12/31/9d5e76035db082f05260ff37d2cfffe3.png)
 
 ### 全球持续Ping(Itdog Ipv6)
 
-![0a2034041bc41eaba859212ef83ced94.png](https://i.miji.bid/2023/12/31/0a2034041bc41eaba859212ef83ced94.png)
+![](https://i.miji.bid/2023/12/31/0a2034041bc41eaba859212ef83ced94.png)
 
 ## 评价
 
@@ -309,7 +309,7 @@ IPV6的ping在联通和电信都挺好的，但是一到移动就拉跨了，丢
 下辈子建议抛弃移动（我就是移动）
 
 附上我家本地网络ping
-![91ad38ca9f0c898dace46d19b795fe6d.png](https://i.miji.bid/2023/12/31/91ad38ca9f0c898dace46d19b795fe6d.png)
+![](https://i.miji.bid/2023/12/31/91ad38ca9f0c898dace46d19b795fe6d.png)
 
 欢迎加入 High Ping 大家庭:
 

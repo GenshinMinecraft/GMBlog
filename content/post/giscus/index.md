@@ -31,11 +31,11 @@ Giscus 一般用于 Hexo / Hugo / Vuepress / Vitepress 等基于纯 Html 的博�
 
 这是本博客添加 Giscus 后的样子: 
 
-![alt text](https://img.genmin.icu/p/giscus/image-1.png)
+![](https://img.genmin.icu/p/giscus/image-1.png)
 
 在 Github Discussions 会显示:
 
-![alt text](https://img.genmin.icu/p/giscus/image-2.png)
+![](https://img.genmin.icu/p/giscus/image-2.png)
 
 ## 实践
 
@@ -45,7 +45,7 @@ Giscus 一般用于 Hexo / Hugo / Vuepress / Vitepress 等基于纯 Html 的博�
 
 前往 `仓库 - Settings - General - Features`，找到 Discussions 并打开即可
 
-![alt text](https://img.genmin.icu/p/giscus/image-3.png)
+![](https://img.genmin.icu/p/giscus/image-3.png)
 
 随后安装 Giscus: <https://github.com/apps/giscus>
 
@@ -59,35 +59,35 @@ Giscus 一般用于 Hexo / Hugo / Vuepress / Vitepress 等基于纯 Html 的博�
 
 此处填写仓库信息: 
 
-![alt text](https://img.genmin.icu/p/giscus/image-4.png)
+![](https://img.genmin.icu/p/giscus/image-4.png)
 
 #### 页面 ↔️ discussion 映射关系
 
 下面的是对于 Discussions 名称的设定，也就是这个的命名: 
 
-![alt text](https://img.genmin.icu/p/giscus/image-5.png)
+![](https://img.genmin.icu/p/giscus/image-5.png)
 
 个人推荐使用 `pathname`，也就是网站 URL 的路径部分，对于日常调试环境非常友好
 
-![alt text](https://img.genmin.icu/p/giscus/image-6.png)
+![](https://img.genmin.icu/p/giscus/image-6.png)
 
 #### Discussion 分类
 
 Discussion 分类 按照推荐就行了
 
-![alt text](https://img.genmin.icu/p/giscus/image-8.png)
+![](https://img.genmin.icu/p/giscus/image-8.png)
 
 #### 特性
 
 这个因人而异吧，我只开了个评论框在评论上方
 
-![alt text](https://img.genmin.icu/p/giscus/image-7.png)
+![](https://img.genmin.icu/p/giscus/image-7.png)
 
 #### 主题
 
 如何选择一个合适的主题呢？很简单，当你在这一界面选择主题后，将会更改当前界面的主题，找到一个适合自己博客的就好啦
 
-![alt text](https://img.genmin.icu/p/giscus/image-9.png)
+![](https://img.genmin.icu/p/giscus/image-9.png)
 
 #### 保存配置
 
@@ -121,7 +121,7 @@ Discussion 分类 按照推荐就行了
 
 路径在 `./themes/hugo-theme-stack/layouts/partials/article/article.html`，找个位置放好就行
 
-![alt text](https://img.genmin.icu/p/giscus/image-10.png)
+![](https://img.genmin.icu/p/giscus/image-10.png)
 
 ## 小结
 

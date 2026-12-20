@@ -31,7 +31,7 @@ categories:
 安装在安卓设备上
 
 打开就可以授权*Root*权限并安装**Boot**了
-![Alt text](https://img.genmin.icu/p/magisk/image.png)
+![](https://img.genmin.icu/p/magisk/image.png)
 
 *注：初次进入Magisk Delta也许没有`直接安装`选项，可以杀死后台再进入Magisk Delta，修复环境后，即可直接安装！*
 
@@ -49,7 +49,7 @@ categories:
 
 然后重启手机，回到设置中的MagiskHide界面，就可以找到**配置超级用户列表**
 
-![1](https://img.genmin.icu/p/magisk/image-3.png)
+![](https://img.genmin.icu/p/magisk/image-3.png)
 
 在里面可以设置需要使用**Root权限**的应用，可以说是最强劲的*隐藏root*！
 

@@ -132,7 +132,7 @@ Metadata，中文名元数据
 - 专辑序号
 - 年代（时间）
 而 `Navidrome` 会自动搜索歌曲的 `Metadata` ，用于展示歌曲信息
-如：![IMG_20231125_214837_038.jpg](https://img.genmin.icu/p/navidrome/IMG_20231125_214837_038.jpg)
+如：![](https://img.genmin.icu/p/navidrome/IMG_20231125_214837_038.jpg)
 这些就是自动从 `Metadata` 中检索出来的数据
 而如果**没有 `Metadata`**，就会导致***不美观***，且***无法正确检索音乐信息，无法正确分类与排序歌曲***
 
@@ -173,14 +173,14 @@ go build -ldflags="-w -s"
 
 ## 初步设置 Navidrome
 通过 `systemctl start navidrome` 打开 `Navidrome` 后，在浏览器访问你所设置的 IP 与 Port，如出现`设置管理员`界面即为成功
-![images.png](images.png)
+![](images.png)
 
 在`右上角-个性化`设置项中，可以调整自己喜欢的**主题**与**界面语言**等，**还可以和其他流媒体音乐平台进行互通**，不过一般来说，比较不常使用
-![Screenshot_20231126-094053.png](https://img.genmin.icu/p/navidrome/Screenshot_20231126-094053.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-094053.png)
 
 `Navidrome` 是一个多用户的系统，每个账号都有独自的**喜欢列表**，**歌单**等，我们可以在`用户`设置项中***管理帐号***，包括但不限于：**新增账号、管理帐号、修改密码**等
 ~~其实好像在 Homecloud 没啥用（~~
-![Screenshot_20231126-094441.png](https://img.genmin.icu/p/navidrome/Screenshot_20231126-094441.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-094441.png)
 
 还有一个设置项叫做`转码`，需要 `FFmpeg` 的支持，一般来说不太会用到，可以*自行研究*
 
@@ -214,11 +214,11 @@ Windows
 
 	Shut on Android Symfonium
 
-![主界面](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101054.png)
-![播放界面](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101113.png)
-![歌词界面](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101524.png)
-![专辑界面](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101135.png)
-![搜索界面](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101150.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101054.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101113.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101524.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101135.png)
+![](https://img.genmin.icu/p/navidrome/Screenshot_20231126-101150.png)
 
 欢迎加入 High Ping 大家庭:
 - [官网](https://highp.ing)

@@ -39,7 +39,7 @@ categories:
 直接前往 [Releases](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan/releases) 下载最新的对应你系统版本的压缩包
 
 下载后解压，一般会有以下的文件:
-![alt text](https://img.genmin.icu/p/real-esrgan/image-1.png)
+![](https://img.genmin.icu/p/real-esrgan/image-1.png)
 
 *如果是 Linux 系统，则应该先使用 `chmod +x realesrgan-ncnn-vulkan` 来设置可执行权限*
 

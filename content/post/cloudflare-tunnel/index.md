@@ -43,17 +43,17 @@ categories:
 ![](https://img.genmin.icu/p/cloudflare-tunnel/image-5.png)
 
 点击左侧的`Access-Tunnels`
-![Alt text](https://img.genmin.icu/p/cloudflare-tunnel/image-6.png)
+![](https://img.genmin.icu/p/cloudflare-tunnel/image-6.png)
 
 创建Tunnel，点击`Create a tunnel`
-![Alt text](https://img.genmin.icu/p/cloudflare-tunnel/image-7.png)
+![](https://img.genmin.icu/p/cloudflare-tunnel/image-7.png)
 填写名称
 
 按需下载内网穿透的软件
-![Alt text](https://img.genmin.icu/p/cloudflare-tunnel/image-8.png)
+![](https://img.genmin.icu/p/cloudflare-tunnel/image-8.png)
 
 下一步，填写想*连接的域名*以及tunnel穿透的*协议*与*目标地址*，目标地址可以是本机/内网/公网~~（所以你甚至可以把tunnel当作中转使用）~~
-![Alt text](https://img.genmin.icu/p/cloudflare-tunnel/image-9.png)
+![](https://img.genmin.icu/p/cloudflare-tunnel/image-9.png)
 
 最后**完成创建**即可！
 

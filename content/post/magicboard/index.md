@@ -44,7 +44,7 @@ categories:
 
 ### Arduino Uno R3
 
-![alt text](https://img.genmin.icu/p/magicboard/image.png)
+![](https://img.genmin.icu/p/magicboard/image.png)
 
 第一位绝对是大名鼎鼎的 Arduino Uno R3
 
@@ -75,7 +75,7 @@ IO 少，仅有 14 个 GPIO，一般项目都有可能不够
 
 ### DFRduino UNO R3
 
-![alt text](https://img.genmin.icu/p/magicboard/image-1.png)
+![](https://img.genmin.icu/p/magicboard/image-1.png)
 
 我的入门板子，来自于 DFRobot
 
@@ -94,7 +94,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### 国产 Arduino Uno R3 兼容板
 
-![alt text](https://img.genmin.icu/p/magicboard/image-3.png)
+![](https://img.genmin.icu/p/magicboard/image-3.png)
 
 最经济的板子
 
@@ -120,7 +120,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### Arduino Uno R3 替代版 / 改进版 (LGT8F328P)
 
-![alt text](https://img.genmin.icu/p/magicboard/image-2.png)
+![](https://img.genmin.icu/p/magicboard/image-2.png)
 
 该板子非常少人用，特点就是便宜，缺点就是不完全兼容 Arduino Uno R3
 
@@ -143,7 +143,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### Arduino Mega 2560 R3
 
-![alt text](https://img.genmin.icu/p/magicboard/image-4.png)
+![](https://img.genmin.icu/p/magicboard/image-4.png)
 
 最有名的超多 IO 板
 
@@ -172,7 +172,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### DFRduino Mega 2560
 
-![alt text](https://img.genmin.icu/p/magicboard/image-5.png)
+![](https://img.genmin.icu/p/magicboard/image-5.png)
 
 与 Arduino Mega 2560 R3 基本无异
 
@@ -191,7 +191,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### 国产 Arduino Mega 2560 R3 兼容板
 
-![alt text](https://img.genmin.icu/p/magicboard/image-6.png)
+![](https://img.genmin.icu/p/magicboard/image-6.png)
 
 便宜大碗谁不爱，火速购入
 
@@ -217,7 +217,7 @@ DFRduino UNO R3 完全兼容 Arduino UNO R3版本，与原版基本无差别
 
 ### Arduino Nano
 
-![alt text](https://img.genmin.icu/p/magicboard/image-7.png)
+![](https://img.genmin.icu/p/magicboard/image-7.png)
 
 国内不是很常见，但是也有用的
 
@@ -236,7 +236,7 @@ USB 转串口芯片用的是 `FT232RL` 而不是 `16u2`，可拓展性不太行�
 
 ### DFRduino Nano
 
-![alt text](https://img.genmin.icu/p/magicboard/image-8.png)
+![](https://img.genmin.icu/p/magicboard/image-8.png)
 
 与 Arduino Nano 基本无异
 
@@ -253,7 +253,7 @@ USB 转串口芯片用的是 `FT232RL` 而不是 `16u2`，可拓展性不太行�
 
 ### 国产 Arduino Nano 兼容板
 
-![alt text](https://img.genmin.icu/p/magicboard/image-9.png)
+![](https://img.genmin.icu/p/magicboard/image-9.png)
 
 - 价格: PDD 10 RMB / 本人实际购买 0 RMB
 - Chip: ATmega328
@@ -316,7 +316,7 @@ ESP32 选型还是挺复杂的，而且很多芯片下面还细分好多模组�
 
 ### 掌控板 V2
 
-![alt text](https://img.genmin.icu/p/magicboard/image-11.png)
+![](https://img.genmin.icu/p/magicboard/image-11.png)
 
 - 官方链接: <https://mpython.readthedocs.io/zh-cn/master/>
 - 价格: 官方 99 RMB / 本人实际购买 0 RMB
@@ -349,7 +349,7 @@ ESP32 选型还是挺复杂的，而且很多芯片下面还细分好多模组�
 
 比较推荐简单入门使用，能把玩一下
 
-![alt text](https://img.genmin.icu/p/magicboard/image-10.png)
+![](https://img.genmin.icu/p/magicboard/image-10.png)
 
 一般与拓展板一起使用，名为 掌中宝
 
@@ -366,7 +366,7 @@ ESP32 选型还是挺复杂的，而且很多芯片下面还细分好多模组�
 
 ### 乐动掌控
 
-![alt text](https://img.genmin.icu/p/magicboard/image-12.png)
+![](https://img.genmin.icu/p/magicboard/image-12.png)
 
 - 官方链接: <https://www.labplus.cn/forum-hardware-ledong>
 - 价格: 官方 298 RMB / 本人实际购买 0 RMB
@@ -387,7 +387,7 @@ ESP32 选型还是挺复杂的，而且很多芯片下面还细分好多模组�
 
 ### 行空板 K10
 
-![alt text](https://img.genmin.icu/p/magicboard/image-13.png)
+![](https://img.genmin.icu/p/magicboard/image-13.png)
 
 - 官方链接: <https://www.unihiker.com.cn/products/k10>
 - 价格: 官方 158 RMB / 本人实际购买 0 RMB
@@ -427,7 +427,7 @@ PS: 这里指的是性能足够运行完整 Linux 系统的板子，并且经常
 
 ### 1956
 
-![alt text](https://img.genmin.icu/p/magicboard/image-14.png)
+![](https://img.genmin.icu/p/magicboard/image-14.png)
 
 - 官方链接: <https://www.labplus.cn/new1956>
 - 价格: 官方 497 RMB / 本人实际购买 0 RMB
@@ -463,7 +463,7 @@ PS: 这里指的是性能足够运行完整 Linux 系统的板子，并且经常
 
 ### 行空板 M10
 
-![alt text](https://img.genmin.icu/p/magicboard/image-15.png)
+![](https://img.genmin.icu/p/magicboard/image-15.png)
 
 - 官方链接: <https://www.unihiker.com.cn/products/m10>
 - 价格: 官方 399 RMB / 本人实际购买 0 RMB
@@ -517,7 +517,7 @@ DFRobot 的主力开发板，主要面向 AI 的，也是封装了所有的库�
 
 ### Micro:bit
 
-![alt text](https://img.genmin.icu/p/magicboard/image-16.png)
+![](https://img.genmin.icu/p/magicboard/image-16.png)
 
 - 官方链接: <https://microbit.org/>
 - 价格: 官方 19 USD / 国内 PDD 购买 80 RMB / 本人实际购买 0 RMB

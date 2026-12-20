@@ -28,7 +28,7 @@ ICMP Ping 是一个广泛的用于测试链路状态的工具，常常被用在�
 
 ### Ping 工作于 Layer 3
 
-![alt text](https://img.genmin.icu/p/pingpong/image.png)
+![](https://img.genmin.icu/p/pingpong/image.png)
 
 很多人 (包括很久以前的我)，一直以为 Ping 工作在 Layer 4
 

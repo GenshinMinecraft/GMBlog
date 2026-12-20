@@ -23,9 +23,9 @@ categories:
 
 因为其开源的特性，任何人均可搭建，无需收取**任何费用**！
 
-官方效果图：![Alt text](https://img.genmin.icu/p/fulltclash/68747470733a2f2f75706c6f61642e63632f69312f323032332f30332f33302f7879544752752e706e67.png)
+官方效果图：![](https://img.genmin.icu/p/fulltclash/68747470733a2f2f75706c6f61642e63632f69312f323032332f30332f33302f7879544752752e706e67.png)
 
-![Alt text](https://img.genmin.icu/p/fulltclash/68747470733a2f2f75706c6f61642e63632f69312f323032332f30332f3330.png)
+![](https://img.genmin.icu/p/fulltclash/68747470733a2f2f75706c6f61642e63632f69312f323032332f30332f3330.png)
 
 想要搭建**FullTclash**机器人，你只需要以下的几样东西：
 - 脑子与手

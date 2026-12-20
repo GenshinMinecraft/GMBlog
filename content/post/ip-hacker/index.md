@@ -32,19 +32,19 @@ categories:
 
 基础运行:
 
-![alt text](https://img.genmin.icu/p/ip-hacker/image.png)
+![](https://img.genmin.icu/p/ip-hacker/image.png)
 
 包含所有项目:
 
-![alt text](https://img.genmin.icu/p/ip-hacker/image-1.png)
+![](https://img.genmin.icu/p/ip-hacker/image-1.png)
 
 Json 输出:
 
-![alt text](https://img.genmin.icu/p/ip-hacker/image-2.png)
+![](https://img.genmin.icu/p/ip-hacker/image-2.png)
 
 自定义组合:
 
-![alt text](https://img.genmin.icu/p/ip-hacker/image-3.png)
+![](https://img.genmin.icu/p/ip-hacker/image-3.png)
 
 ## 安装
 

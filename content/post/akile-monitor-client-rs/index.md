@@ -26,7 +26,7 @@ categories:
 
 ### 空间占用
 
-![alt text](image.png)
+![](image.png)
 
 上为原版，下为重写的 Rust 版本
 
@@ -35,10 +35,10 @@ categories:
 ### 内存占用
 
 - 原版
-    ![alt text](https://img.genmin.icu/p/akile-monitor-client-rs/image-1.png)
+    ![](https://img.genmin.icu/p/akile-monitor-client-rs/image-1.png)
 
 - 重写的 Rust 版本
-    ![alt text](https://img.genmin.icu/p/akile-monitor-client-rs/image-2.png)
+    ![](https://img.genmin.icu/p/akile-monitor-client-rs/image-2.png)
 
 可见，原版占用约为 `18MiB`，重写的 Rust 版本占用约为 `4MiB`
 
@@ -80,11 +80,11 @@ PS: Arm64 架构内存更少，约 `1.76MiB`，
 
 首先，请先来到本项目的 [Action](https://github.com/GenshinMinecraft/ak_monitor_client_rs/actions) 界面: (下载要登录 Github 账户)
 
-![alt text](https://img.genmin.icu/p/akile-monitor-client-rs/D89F5AA7-329E-47ED-AB9B-C69FF0E8084B.png)
+![](https://img.genmin.icu/p/akile-monitor-client-rs/D89F5AA7-329E-47ED-AB9B-C69FF0E8084B.png)
 
 进入最新的自动构建，向下翻找:
 
-![alt text](https://img.genmin.icu/p/akile-monitor-client-rs/C730F21F-2DD5-4C0C-AAEB-6094B5D59C99.png)
+![](https://img.genmin.icu/p/akile-monitor-client-rs/C730F21F-2DD5-4C0C-AAEB-6094B5D59C99.png)
 
 在这里，请找到你的被控主机的系统与架构，并下载其压缩包
 
@@ -182,7 +182,7 @@ sudo systemctl enable --now akile_monitor_client
 
 ## 结语
 
-![alt text](https://img.genmin.icu/p/akile-monitor-client-rs/498B690B-5D33-4C37-A9D0-A39BBAA4486A.png)
+![](https://img.genmin.icu/p/akile-monitor-client-rs/498B690B-5D33-4C37-A9D0-A39BBAA4486A.png)
 
 感谢你能看到这里，这是对一位开源工作者的最大之境，也希望本项目能帮到你
 

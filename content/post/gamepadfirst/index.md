@@ -13,7 +13,7 @@ categories:
 
 [<-前往本博客获取更好阅读体验->](https://c1oudf1are.eu.org/p/gamepadfist/)
 
-![alt text](https://img.genmin.icu/p/gamepadfist/image-1.png)
+![](https://img.genmin.icu/p/gamepadfist/image-1.png)
 
 最近为了提升一下游戏体验，想找个 PC 端与手机通用的手柄，于是注意到了盖世小鸡家的**启明星**
 
@@ -33,7 +33,7 @@ categories:
 
 比如蓄力型武器*开始*和*打断*还有*发射*都有不同的变化，打起来确实挺爽的
 
-![alt text](https://img.genmin.icu/p/gamepadfist/image.png)
+![](https://img.genmin.icu/p/gamepadfist/image.png)
 
 昨天和今天都在凹主线，真 jb 好玩朋友
 

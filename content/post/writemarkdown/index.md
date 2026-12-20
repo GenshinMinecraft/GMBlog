@@ -37,10 +37,10 @@ categories:
 可能很多内容创作者都没有意识到这一点，我们需要在 **英文/数字与汉字** 之间输入恰当的空格
 
 正确示范: 
-![适当的空格](https://img.genmin.icu/p/writemarkdown/image.png)
+![](https://img.genmin.icu/p/writemarkdown/image.png)
 
 错误示范: 
-![不适当的空格与大小写](https://img.genmin.icu/p/writemarkdown/image-1.png)
+![](https://img.genmin.icu/p/writemarkdown/image-1.png)
 上图应改为 `本教程环境为 Ubuntu 22.04`
 
 一般的，大部分单词开头首字母**都应该大写**，当数字与字母连接时，也应该使用空格！
@@ -51,7 +51,7 @@ categories:
 #### 需要高亮的地方
 一些专有名词，比如本文的 `High Ping Network`
 
-![适当的高亮](https://img.genmin.icu/p/writemarkdown/image-2.png)
+![](https://img.genmin.icu/p/writemarkdown/image-2.png)
 
 或是一些介绍的对象，都应当有适当的高亮，不然会造成阅读困难，让读者抓不住重点
 #### 无需高亮的地方
@@ -59,27 +59,27 @@ categories:
 
 列表所介绍的东西，前面不需要，后面需要
 
-![列表高亮](https://img.genmin.icu/p/writemarkdown/image-3.png)
+![](https://img.genmin.icu/p/writemarkdown/image-3.png)
 
 当列表没有对每个项目的介绍时 (可以想象为无冒号)，全都不需要高亮
 
 ### 图片的用法
 图片的基本 `Markdown` 语法为
 ```Markdown
-![Alt text](FileName)
+![](FileName)
 ```
 
 其中，`FileName` 并不重要，重要的是 `Alt text`
 
 应当在 `Alt text` 中写一些关于这张图片的信息，简单介绍即可
 
-![图片的用法](https://img.genmin.icu/p/writemarkdown/image-4.png)
+![](https://img.genmin.icu/p/writemarkdown/image-4.png)
 
 ### 标题的递进
 
 千万，千万不要乱递进标题
 
-![标题错误示范](https://img.genmin.icu/p/writemarkdown/image-5.png)
+![](https://img.genmin.icu/p/writemarkdown/image-5.png)
 
 上面的图片 从两个#，直接跳到四个#了
 
@@ -91,7 +91,7 @@ categories:
 
 在每一句话的*结尾*，当不需要强调突出的时候，尽量避免出现*句号与逗号*
 
-![标点符号](https://img.genmin.icu/p/writemarkdown/image-6.png)
+![](https://img.genmin.icu/p/writemarkdown/image-6.png)
 
 可以看到，本文每一段的结尾，从来都没有句号与逗号
 
@@ -102,21 +102,21 @@ categories:
 
 这会导致不同的 `Markdown 解析器` 出现不同的结果
 
-![括号的错误实验](https://img.genmin.icu/p/writemarkdown/image-7.png)
+![](https://img.genmin.icu/p/writemarkdown/image-7.png)
 
 上图中的删除线，在不同的 `Markdown 解析器` 中出现了不同的结果:
 - VSCode: 可以正常显示删除线
-    ![VSCode下划线](https://img.genmin.icu/p/writemarkdown/image-10.png)
+    ![](https://img.genmin.icu/p/writemarkdown/image-10.png)
 - Hexo: 可以正常显示删除线
-    ![Hexo删除线](https://img.genmin.icu/p/writemarkdown/image-9.png)
+    ![](https://img.genmin.icu/p/writemarkdown/image-9.png)
 - Hugo: 无法正常显示删除线
-    ![Hugo删除线](https://img.genmin.icu/p/writemarkdown/image-8.png)
+    ![](https://img.genmin.icu/p/writemarkdown/image-8.png)
 
 我们也可以从上图的比较中看出，使用全角标点符号会有不可预想的后果
 
 所以，这里列出一些建议使用 `英文标点符号`:
 - 冒号: 使用半角符号时候，一般需要在 半角冒号后加一个空格
-    ![冒号正确用法](image-11.png)
+    ![](image-11.png)
 - 括号
 - 下划线
 - 连字符
@@ -125,36 +125,36 @@ categories:
 ### 列表
 `Markdown` 的列表分为两种，`有序列表` 和 `无序列表`，最常使用的时无序列表
 
-![无序列表](https://img.genmin.icu/p/writemarkdown/image-12.png)
+![](https://img.genmin.icu/p/writemarkdown/image-12.png)
 
 在定义一个有序列表时，建议使用 `数字.` 的形式
 
 正确示范:
 
-![有序列表正确示范](https://img.genmin.icu/p/writemarkdown/image-13.png)
+![](https://img.genmin.icu/p/writemarkdown/image-13.png)
 
 错误示范: 
 
-![有序列表错误示范](https://img.genmin.icu/p/writemarkdown/image-14.png)
+![](https://img.genmin.icu/p/writemarkdown/image-14.png)
 
 虽然是错误的示范，但是 `Markdown` 会自动帮我们纠正 (部分 `Markdown 解析器` 无此功能)
 
 显示效果:
 
-![有序列表错误示范显示效果](image-15.png)
+![](image-15.png)
 
 ### 引用
 `Markdown` 有一个专门用来引用的语法，那就是 `>`
 
 比如:
 
-![引用](https://img.genmin.icu/p/writemarkdown/image-17.png)
+![](https://img.genmin.icu/p/writemarkdown/image-17.png)
 
 请不要简单地使用一个 `Tab` 进行引用，这样的引用会产生歧义
 
 错误示范:
 
-![引用错误示范](https://img.genmin.icu/p/writemarkdown/image-18.png)
+![](https://img.genmin.icu/p/writemarkdown/image-18.png)
 
 ## 小结
 

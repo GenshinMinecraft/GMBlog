@@ -44,11 +44,11 @@ categories:
 
 先来点图:
 
-![alt text](<https://img.genmin.icu/p/hackerip/2025-06-24 04-49-49.gif>)
+![](<https://img.genmin.icu/p/hackerip/2025-06-24 04-49-49.gif>)
 
-![alt text](https://img.genmin.icu/p/hackerip/image.png)
+![](https://img.genmin.icu/p/hackerip/image.png)
 
-![alt text](https://img.genmin.icu/p/hackerip/image-1.png)
+![](https://img.genmin.icu/p/hackerip/image-1.png)
 
 
 ## 安装
@@ -69,7 +69,7 @@ bash <(wget -qO- -o- https://raw.githubusercontent.com/rsbench/IP-Hacker/refs/he
 
 在 [Github Release](https://github.com/rsbench/IP-Hacker/releases/tag/latest) 下载
 
-![alt text](https://img.genmin.icu/p/hackerip/image-2.png)
+![](https://img.genmin.icu/p/hackerip/image-2.png)
 
 关于 Binary 的选择: 
 
@@ -176,7 +176,7 @@ Options:
 ./IP-Hacker --json | jq
 ```
 
-![alt text](https://img.genmin.icu/p/hackerip/image-3.png)
+![](https://img.genmin.icu/p/hackerip/image-3.png)
 
 当然，也可以传送给其他语言，比如 Python
 

@@ -74,11 +74,11 @@ chmod +x install-komari.sh
 sudo ./install-komari.sh
 ```
 
-![alt text](https://genmin.icu/p/komari-intro/D8CCF2E1-FBC1-40B9-A8C7-75012151F2B6.png)
+![](https://genmin.icu/p/komari-intro/D8CCF2E1-FBC1-40B9-A8C7-75012151F2B6.png)
 
 全新安装，在此处选择 `1` 并回车即可:
 
-![alt text](https://genmin.icu/p/komari-intro/14D9866B-2DEB-44BD-8885-E95C98F7FD18.png)
+![](https://genmin.icu/p/komari-intro/14D9866B-2DEB-44BD-8885-E95C98F7FD18.png)
 
 到了这一步，即可进行下一步
 
@@ -142,7 +142,7 @@ docker logs komari
 
 #### 总流程图
 
-![alt text](https://genmin.icu/p/komari-intro/1D3E643E-8031-4480-BDE5-0E180DCF040F.png)
+![](https://genmin.icu/p/komari-intro/1D3E643E-8031-4480-BDE5-0E180DCF040F.png)
 
 ### 二进制 Binary 安装
 
@@ -161,7 +161,7 @@ cd /opt/komari
 
 从 [Release](https://github.com/komari-monitor/komari/releases) 获取对应系统、架构的 Binary 下载链接:
 
-![alt text](https://genmin.icu/p/komari-intro/05B994CA-2272-4797-AFEF-F1B29107C6CC.png)
+![](https://genmin.icu/p/komari-intro/05B994CA-2272-4797-AFEF-F1B29107C6CC.png)
 
 比如我是 Linux Arm64，复制出来下载链接长这样:
 
@@ -194,7 +194,7 @@ chmod +x ./komari
 
 待到输出如图即可 `Ctrl-C` 直接停止:
 
-![alt text](https://genmin.icu/p/komari-intro/B6702AE8-8E17-47C5-8F5A-EDDD2D575867.png)
+![](https://genmin.icu/p/komari-intro/B6702AE8-8E17-47C5-8F5A-EDDD2D575867.png)
 
 保存好展示的随机生成的账号密码
 
@@ -240,13 +240,13 @@ systemctl enable komari --now
 
 点击右上角登录，输入初始账号密码:
 
-![alt text](https://genmin.icu/p/komari-intro/DA11F255-857E-4A99-86FE-AF14950C1CF3.png)
+![](https://genmin.icu/p/komari-intro/DA11F255-857E-4A99-86FE-AF14950C1CF3.png)
 
 有一大部分人在此处报告使用默认密码无法登录，请注意在终端不要复制多余字符
 
 ### 更改用户名和密码
 
-![alt text](https://genmin.icu/p/komari-intro/4AF95712-78E9-4634-BA09-AC6BCD6DD402.png)
+![](https://genmin.icu/p/komari-intro/4AF95712-78E9-4634-BA09-AC6BCD6DD402.png)
 
 在左侧栏中找到 `账户`，先修改用户名，后修改密码
 
@@ -254,7 +254,7 @@ systemctl enable komari --now
 
 ### 更改基础信息
 
-![alt text](https://genmin.icu/p/komari-intro/65FB0099-2157-43E4-878D-1C4D6DEA9619.png)
+![](https://genmin.icu/p/komari-intro/65FB0099-2157-43E4-878D-1C4D6DEA9619.png)
 
 在左侧栏中找到 `设置-站点`，修改站点名称以及描述
 
@@ -316,15 +316,15 @@ Cloudflare 支持非常用端口的代理，配置还算简单
 
 用常规方法解析到 IP 并打开小黄云后，来到 `域名-规则-创建规则-源服务器规则`:
 
-![alt text](https://genmin.icu/p/komari-intro/E9E0A4B9-F697-467A-98FC-28536E83E7B2.png)
+![](https://genmin.icu/p/komari-intro/E9E0A4B9-F697-467A-98FC-28536E83E7B2.png)
 
 名称随意填写，选择 `自定义筛选表达式`，规则写成 `主机名-等于-[你的 Komari 使用的域名]`:
 
-![alt text](https://genmin.icu/p/komari-intro/BE44DC83-7A71-471E-9BA9-4287FD963A06.png)
+![](https://genmin.icu/p/komari-intro/BE44DC83-7A71-471E-9BA9-4287FD963A06.png)
 
 最后的重定向端口写成 Komari 服务的端口即可 (默认为 25774):
 
-![alt text](https://genmin.icu/p/komari-intro/6205CAB1-49A7-4666-8BB3-46461E3DB78C.png)
+![](https://genmin.icu/p/komari-intro/6205CAB1-49A7-4666-8BB3-46461E3DB78C.png)
 
 默认情况下，Cloudflare 会打开 Websocket 开关，并配置好证书，所以不需要其他操作
 
@@ -336,23 +336,23 @@ Cloudflare Tunnels 类似于内网穿透服务，若你的机器没有公网 IP 
 
 在 Cloudflare 账户主页找到 `Zero Trust`:
 
-![alt text](https://genmin.icu/p/komari-intro/601FE8AA-50B5-4936-8950-C5CBCE9A13AB.png)
+![](https://genmin.icu/p/komari-intro/601FE8AA-50B5-4936-8950-C5CBCE9A13AB.png)
 
 左侧栏目 `网络-Tunnels-新建隧道`:
 
-![alt text](https://genmin.icu/p/komari-intro/9236AE89-85DA-426A-9F8E-087E4263B545.png)
+![](https://genmin.icu/p/komari-intro/9236AE89-85DA-426A-9F8E-087E4263B545.png)
 
 选择 Cloudflared:
 
-![alt text](https://genmin.icu/p/komari-intro/661F623A-0FEB-410C-BEB7-BD6A0D7ED1E5.png)
+![](https://genmin.icu/p/komari-intro/661F623A-0FEB-410C-BEB7-BD6A0D7ED1E5.png)
 
 名字随便起，根据自己系统和架构选择，然后执行 Cloudflare 所提供的命令即可:
 
-![alt text](https://genmin.icu/p/komari-intro/494BFFE9-AB90-4755-8087-EBD419425B82.png)
+![](https://genmin.icu/p/komari-intro/494BFFE9-AB90-4755-8087-EBD419425B82.png)
 
 按照如图配置你的域名、本地的 Komari 服务链接:
 
-![alt text](https://genmin.icu/p/komari-intro/58767E6B-41D5-46FF-864D-07519E4FC14B.png)
+![](https://genmin.icu/p/komari-intro/58767E6B-41D5-46FF-864D-07519E4FC14B.png)
 
 默认情况下，Cloudflare 会打开 Websocket 开关，并配置好证书，所以不需要其他操作
 
@@ -808,7 +808,7 @@ Ping 的目标地址可以是任何地址，不论是内网还是外网
 
 随后可以选择服务器，可以为多个服务器同时配置监测服务:
 
-![20250913131348.png](https://genmin.icu/p/komari-intro/20250913131348.png)
+![](https://genmin.icu/p/komari-intro/20250913131348.png)
 
 随后填写间隔时间，不建议小于 30 sec，有可能会导致数据库过大 (特别是多服务器、多监测点、保存时间长的环境)
 
@@ -892,11 +892,11 @@ OAuth 可使用第三方账号登录到 Komari，而不用输入 Komari 的账�
 
 来到 Komari 后台 `账户-单点登录-绑定外部账户`:
 
-![alt text](https://genmin.icu/p/komari-intro/image-1.png)
+![](https://genmin.icu/p/komari-intro/image-1.png)
 
 授权后，回到该界面，看到自己的账户被绑定成功即可:
 
-![alt text](https://genmin.icu/p/komari-intro/image-2.png)
+![](https://genmin.icu/p/komari-intro/image-2.png)
 
 #### 测试登录
 

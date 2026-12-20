@@ -130,7 +130,7 @@ categories:
 
 前往着一个网址：<https://opengapps.org/>
 
-![Alt](https://img.genmin.icu/p/androidinstallgoogle/umxgov.webp)
+![](https://img.genmin.icu/p/androidinstallgoogle/umxgov.webp)
 
 在图中选择你设备的`架构(一般为ARM64)`、`安卓版本`、`你所需要的Gapps的版本`
 
@@ -162,7 +162,7 @@ categories:
 
 在一些*冷门或是国产设备*上使用上述方法安装`Google 框架`时，会出现`Google Play 设备未获得Play保护机制认证`这一提示：
 
-![Alt text](https://img.genmin.icu/p/androidinstallgoogle/image-1.png)
+![](https://img.genmin.icu/p/androidinstallgoogle/image-1.png)
 
 ### 1.安装DeviceID
 
@@ -184,7 +184,7 @@ categories:
 
 登入你的`Google账户`，并输入你上面获取的`GSFID`:(图来自知乎)
 
-![Alt text](image-3.png)
+![](image-3.png)
 
 点击`注册`，等待一会即可！
 

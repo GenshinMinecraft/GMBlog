@@ -26,7 +26,7 @@ CloudFlare越来越慢了，CloudFlare哪里慢了，这么多年都是这个速
 
 首发于 <https://t.me/aries_init/6083>
 
-![Alt text](https://img.genmin.icu/p/ruipingcloudflare/image.png)
+![](https://img.genmin.icu/p/ruipingcloudflare/image.png)
 
 欢迎加入 High Ping 大家庭:
 - [官网](https://highp.ing)

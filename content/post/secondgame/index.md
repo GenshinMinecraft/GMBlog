@@ -29,7 +29,7 @@ Hi，这里是 GenshinMinecraft，推荐进入本博客阅读本文: <https://ge
 
 当时我刚刚四年级 (如果没算错的话)，拿的还是我妈的 iPhone 8 Plus 来玩
 
-![alt text](https://img.genmin.icu/p/secondgame/IMG_20260704_201640_compressed.jpeg)
+![](https://img.genmin.icu/p/secondgame/IMG_20260704_201640_compressed.jpeg)
 
 这图是我在今年翻出来这部旧手机拍的，虽然它在下载「崩铁」
 
@@ -63,13 +63,13 @@ Hi，这里是 GenshinMinecraft，推荐进入本博客阅读本文: <https://ge
 
 总之就是猛猛开，结果当然可以预料
 
-![alt text](https://img.genmin.icu/p/secondgame/D6D9A185-14DB-451B-B223-63EC10E13131.png)
+![](https://img.genmin.icu/p/secondgame/D6D9A185-14DB-451B-B223-63EC10E13131.png)
 
 ### 第三次
 
 2026 年的国庆假期，实在闲来无事，又在全平台下载了「原神」，用了很久以前的小号，继续打去了
 
-![alt text](https://img.genmin.icu/p/secondgame/F1B643E8-2914-4059-AFD8-C5FFCF106D37.png)
+![](https://img.genmin.icu/p/secondgame/F1B643E8-2914-4059-AFD8-C5FFCF106D37.png)
 
 国庆假期六天，我打了 50H 的「原神」，从刚到璃月打完了须弥的主线，挺累的
 
@@ -101,7 +101,7 @@ Hi，这里是 GenshinMinecraft，推荐进入本博客阅读本文: <https://ge
 
 「崩铁」是我**唯一一个从开服坚持玩到今天的**二游，从开服到写这篇文章的 2026.11.08，间隔了 1292 天，而我上线了 936 天
 
-![alt text](https://img.genmin.icu/p/secondgame/image-1.png)
+![](https://img.genmin.icu/p/secondgame/image-1.png)
 
 大约是 72.45% 的在线率，最长间隔不上「崩铁」的时间不超过 5 天，所以我从未见过「崩铁」的回归奖励长啥样 (很奇怪)
 
@@ -117,9 +117,9 @@ Hi，这里是 GenshinMinecraft，推荐进入本博客阅读本文: <https://ge
 
 至今，我玩「崩铁」还是 0 氪。但是「崩铁」以活动福利多为名，所以我拥有的角色的强度真的不算差，至少都是可以打满深渊的 *(不算异相仲裁的话)*
 
-![alt text](https://img.genmin.icu/p/secondgame/image-2.png)
+![](https://img.genmin.icu/p/secondgame/image-2.png)
 
-![alt text](https://img.genmin.icu/p/secondgame/image-3.png)
+![](https://img.genmin.icu/p/secondgame/image-3.png)
 
 不需要太高的命座，不论怎么配都是不会愁于 *打不过大世界* 或者 *打不过任务的*，几乎不可能发生
 

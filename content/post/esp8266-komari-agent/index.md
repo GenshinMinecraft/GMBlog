@@ -28,11 +28,11 @@ categories:
 
 为了方便使用，我封装成了一个库，直接放入 [`.h`](https://raw.githubusercontent.com/GenshinMinecraft/komari-agent-for-esp8266-arduinoc/refs/heads/main/komari.h) 和 [`.cpp`](https://raw.githubusercontent.com/GenshinMinecraft/komari-agent-for-esp8266-arduinoc/refs/heads/main/komari.cpp) 到项目文件夹即可使用:
 
-![alt text](https://img.genmin.icu/p/esp8266-komari-agent/025A4B18-53E8-4A97-8F10-8DF9C0F74FB8.png)
+![](https://img.genmin.icu/p/esp8266-komari-agent/025A4B18-53E8-4A97-8F10-8DF9C0F74FB8.png)
 
 随后去 `.cpp` 文件定义一下 Komari 主控的地址、Token什么的:
 
-![alt text](https://img.genmin.icu/p/esp8266-komari-agent/BF501E9A-2F09-4358-AD99-E70670729837.png)
+![](https://img.genmin.icu/p/esp8266-komari-agent/BF501E9A-2F09-4358-AD99-E70670729837.png)
 
 需要注意的是，我没有写 TLS 兼容，所以只能连接到 HTTP 主控 (不强制 HTTPs 也可以)
 
@@ -91,6 +91,6 @@ void loop() {
 
 效果如图:
 
-![alt text](https://img.genmin.icu/p/esp8266-komari-agent/1318B3BE-E086-4694-9E83-6AF3EC78E946.png)
+![](https://img.genmin.icu/p/esp8266-komari-agent/1318B3BE-E086-4694-9E83-6AF3EC78E946.png)
 
-![alt text](https://img.genmin.icu/p/esp8266-komari-agent/8E0B8254-2F1E-4DE5-8F25-36823AB97552.png)
+![](https://img.genmin.icu/p/esp8266-komari-agent/8E0B8254-2F1E-4DE5-8F25-36823AB97552.png)

@@ -44,7 +44,7 @@ CPU 占用率常年不过 10%，内存约 30%
 
 Github: <https://github.com/XGHeaven/homebox>
 
-![From Github](https://img.genmin.icu/p/2025homecloud/image.png)
+![](https://img.genmin.icu/p/2025homecloud/image.png)
 
 ~~虽然用到的次数很少就是了~~
 
@@ -56,7 +56,7 @@ Github: <https://github.com/dani-garcia/vaultwarden>
 
 自从更新了 Web 新版 UI 之后就很好看了，手机端我一般使用 [KeyGuard](https://github.com/AChep/keyguard-app)，同样好看
 
-![alt text](https://img.genmin.icu/p/2025homecloud/image-1.png)
+![](https://img.genmin.icu/p/2025homecloud/image-1.png)
 
 就是不知道为什么 Chrome 插件经常性掉登录，希望优化下
 
@@ -72,7 +72,7 @@ Github: <https://github.com/go-gitea/gitea>
 
 定时监控，用的次数也不多
 
-![alt text](https://img.genmin.icu/p/2025homecloud/image-2.png)
+![](https://img.genmin.icu/p/2025homecloud/image-2.png)
 
 Github: <https://github.com/louislam/uptime-kuma>
 
@@ -84,7 +84,7 @@ Github: <https://github.com/louislam/uptime-kuma>
 
 Github: <https://github.com/gnmyt/Nexterm>
 
-![alt text](https://img.genmin.icu/p/2025homecloud/image-3.png)
+![](https://img.genmin.icu/p/2025homecloud/image-3.png)
 
 比起这个，我挺喜欢他的 UI 的，比其他的 SSH 工具都要好，就是功能不太全面
 
@@ -94,7 +94,7 @@ Github: <https://github.com/gnmyt/Nexterm>
 
 Github: <https://github.com/AlistGo/alist>
 
-![alt text](https://img.genmin.icu/p/2025homecloud/image-4.png)
+![](https://img.genmin.icu/p/2025homecloud/image-4.png)
 
 挺不喜欢在线看剧的，都是下载到硬盘里面接电视
 
@@ -112,7 +112,7 @@ Github: <https://github.com/muety/wakapi>
 
 最近代码写的不多，所以也很少用
 
-![alt text](https://img.genmin.icu/p/2025homecloud/image-5.png)
+![](https://img.genmin.icu/p/2025homecloud/image-5.png)
 
 ## 小结
 

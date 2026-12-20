@@ -45,7 +45,7 @@ Hi，这里是 GenshinMinecraft
 
 第二次来的移动师傅明显专业许多，直接上分光器，从原有的光猫的光纤上分出两条，**完成了配置**
 
-![alt text](https://img.genmin.icu/p/updatenetwork/qq_pic_merged_1787237821933.jpg)
+![](https://img.genmin.icu/p/updatenetwork/qq_pic_merged_1787237821933.jpg)
 
 顺手还把原有的光猫升级了一手，两个同型号的光猫
 
@@ -59,11 +59,11 @@ Hi，这里是 GenshinMinecraft
 
 送的电视盒子型号是来自海信的贴牌 **IP810N**，该机器采用**海思 MV320** 的芯片，拆机如下
 
-![alt text](https://img.genmin.icu/p/updatenetwork/IMG_20260820_230205.jpg)
+![](https://img.genmin.icu/p/updatenetwork/IMG_20260820_230205.jpg)
 
 主板上留有 ttl 接口，可直接用海信的 HiTool 刷机，不过确实挺累的，晚上十点刷机刷到早上五点
 
-![alt text](https://img.genmin.icu/p/updatenetwork/FACDB68B-4B81-4E32-A830-F7DCC03CD638.png)
+![](https://img.genmin.icu/p/updatenetwork/FACDB68B-4B81-4E32-A830-F7DCC03CD638.png)
 
 刷完即为正常的安卓系统
 
@@ -71,7 +71,7 @@ Hi，这里是 GenshinMinecraft
 
 值得一提的是移动这个盒子的**做工以及散热非常好**
 
-![alt text](https://img.genmin.icu/p/updatenetwork/IMG_20260820_230523.jpg)
+![](https://img.genmin.icu/p/updatenetwork/IMG_20260820_230523.jpg)
 
 有覆盖大面积的铝片 (应该是铝吧) 和散热垫，日常使用完全不用担心过热
 
@@ -83,7 +83,7 @@ Hi，这里是 GenshinMinecraft
 
 给 R4s 卖了，买了个 EasePi R1 PRO，完全满足我现有的需求，购入价 480RMB
 
-![alt text](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-20-23-11-17-010_com.taobao.idl.jpg)
+![](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-20-23-11-17-010_com.taobao.idl.jpg)
 
 8+32 的配置比原来的 EasePi R1 PRO 翻了一倍，估计是工厂测试机，价格也很可以
 
@@ -107,12 +107,12 @@ Hi，这里是 GenshinMinecraft
 - 改为固定 IP，只能分配 `192.168.1.3/32 dev eth0` 和 `192.168.1.5/32 dev eth1`
 - 必须设置 `net.ipv4.conf.ethX.rp_filter = 2`，开放 rp_filter
 - 在 OpenWrt 的路由添加`静态 IPv4 路由`，设置转发路径和网关 `192.168.1.1` 和掩码 `255.255.255.255` 
-    ![alt text](7E734AD3-2843-45BE-A430-30915D5A2809.png)
+    ![](7E734AD3-2843-45BE-A430-30915D5A2809.png)
 - 随后正常配置 MWAN3
 
 太坑了这个玩意，不过效果还是很好的，聚合后测速如下 (应该不是极速，必须要开代理，国内测速服务器均跑不到这个速度):
 
-![alt text](https://img.genmin.icu/p/updatenetwork/image.png)
+![](https://img.genmin.icu/p/updatenetwork/image.png)
 
 大概就是 1000+1000=1766，知足了
 
@@ -144,7 +144,7 @@ NAS 是这次支出的重头戏，所有的网络设备基本上都是为了这�
 
 用的是 FnOS，虽然前不久才暴雷安全问题，但是国产的 NAS 系统确实有且只有这玩意能用，TrueNas 和黑群晖啥的我也懒得折腾，直接梭哈了
 
-![alt text](https://img.genmin.icu/p/updatenetwork/635B6EE2-C4FA-435F-BA33-AE16DCB8DDBE.png)
+![](https://img.genmin.icu/p/updatenetwork/635B6EE2-C4FA-435F-BA33-AE16DCB8DDBE.png)
 
 - 最大的 6t\*4 当然是存重要的照片资料啥的，组成 RAID5，**绝对不能丢**，所以和夸克网盘做同步
 - 2T\*4 存放**游戏** (iSCSI 到我的电脑)，一些小东西，有的时候作为临时盘，组成 RAID5
@@ -156,17 +156,17 @@ NAS 是这次支出的重头戏，所有的网络设备基本上都是为了这�
 
 这台机器完全可以榨干软路由性能，运行外网下载服务可完全保持在 230MB/s 的速度上:
 
-![alt text](https://img.genmin.icu/p/updatenetwork/943B8BB1-A8B7-4C4C-A492-18A5B9D77EC1.png)
+![](https://img.genmin.icu/p/updatenetwork/943B8BB1-A8B7-4C4C-A492-18A5B9D77EC1.png)
 
 此时软路由占用如下:
 
-![alt text](https://img.genmin.icu/p/updatenetwork/07B83F8D-BDB6-4D1F-BE69-41260A68CDE6.png)
+![](https://img.genmin.icu/p/updatenetwork/07B83F8D-BDB6-4D1F-BE69-41260A68CDE6.png)
 
 不太能接受啊，RK3568 转发性能还是不行，也许是链路聚合的锅
 
 我家的 miaospeed 运行在 NAS 上，测速也是无压力: (ikuuu 太好用了+人们，打打广告费)
 
-![alt text](https://img.genmin.icu/p/updatenetwork/CA771E27-4D7E-44F5-98C3-9F45B5BA3FCA.png)
+![](https://img.genmin.icu/p/updatenetwork/CA771E27-4D7E-44F5-98C3-9F45B5BA3FCA.png)
 
 ## 光纤
 
@@ -174,9 +174,9 @@ NAS 是这次支出的重头戏，所有的网络设备基本上都是为了这�
 
 再买一台高性能 Wi-Fi 路由器到我的房间明显不太可能，Wi-Fi 7 设备在国内还是残血的，所以直接**光模块**方案
 
-![alt text](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-16-18-08-51-871_com.xunmeng.pi.jpg)
+![](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-16-18-08-51-871_com.xunmeng.pi.jpg)
 
-![alt text](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-16-18-09-06-710_com.taobao.idl.jpg)
+![](https://img.genmin.icu/p/updatenetwork/Screenshot_2026-08-16-18-09-06-710_com.taobao.idl.jpg)
 
 总成本 200RMB 左右，包括以下设备
 
@@ -185,7 +185,7 @@ NAS 是这次支出的重头戏，所有的网络设备基本上都是为了这�
 - LC 单纤单模模块一对
 - SC-LC 法兰
 
-![alt text](https://img.genmin.icu/p/updatenetwork/IMG_20260820_234840.jpg)
+![](https://img.genmin.icu/p/updatenetwork/IMG_20260820_234840.jpg)
 
 虽然肯定是要走明线的，但是由于是隐形光纤，平常在家也不会看得见，属于可接受范畴
 
@@ -193,7 +193,7 @@ NAS 是这次支出的重头戏，所有的网络设备基本上都是为了这�
 
 ## 整体布局
 
-![alt text](https://img.genmin.icu/p/updatenetwork/image-1.png)
+![](https://img.genmin.icu/p/updatenetwork/image-1.png)
 
 弱电箱不要问为什么有瓶水，光纤买长了没地方卷，找个瓶子卷起来（（（
 

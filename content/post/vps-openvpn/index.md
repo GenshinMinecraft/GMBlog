@@ -37,7 +37,7 @@ categories:
 
     注意修改为 route-nopull 意味着路由需要手动配置，原来的意思是接管全局。
 
-    ![Alt text](https://img.genmin.icu/p/vps-openvpn/image-1.png)
+    ![](https://img.genmin.icu/p/vps-openvpn/image-1.png)
 
 3. 上传配置文件到VPS，这里我命名为 test.conf
 
@@ -77,7 +77,7 @@ categories:
 
     补充: `PureVPN` 授权账号页面
 
-    ![Alt text](https://img.genmin.icu/p/vps-openvpn/image-2.png)
+    ![](https://img.genmin.icu/p/vps-openvpn/image-2.png)
 
 3. 连接 OpenVPN
 
@@ -92,7 +92,7 @@ categories:
     更改 `--cipher` 选项：你也可以通过更改 `OpenVPN`命令中的 `--cipher` 选项来消除警告消息
 
 出现 `Init...` 说明连接成功了，此时会创建一个tun0的虚拟网卡
-![Alt text](https://img.genmin.icu/p/vps-openvpn/image-3.png)
+![](https://img.genmin.icu/p/vps-openvpn/image-3.png)
 
 > 此处 Aries 使用了 `Screen` 来进行示例保活，但本博客有更好的有关于 `Screen` 的文章，请参阅 <https://blog.c1oudf1are.eu.org/p/screen/>
 

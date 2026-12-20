@@ -22,7 +22,7 @@ Hi，这里是 GenshinMinecraft，有幸参与这次的 NodeGet 探针项目的�
 
 开始写这篇文章是 2026.4.27 22:49 分，刚刚我还问酒神：
 
-![alt text](https://img.genmin.icu/p/nodeget-intro/image.png)
+![](https://img.genmin.icu/p/nodeget-intro/image.png)
 
 ## 一些琐事
 

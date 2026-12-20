@@ -32,7 +32,7 @@ CSDN 造成现在这样开发者们人人唾弃的国内平台是有原因的，
 
 它最近搞出来的动作有点多，比如我比较喜欢的 FullTclash 服务
 
-![IMG_20240301_122142_096.jpg](https://img.genmin.icu/p/ruipingcsdn/IMG_20240301_122142_096.jpg)
+![](https://img.genmin.icu/p/ruipingcsdn/IMG_20240301_122142_096.jpg)
 
 很抽象，案发链接: <https://download.csdn.net/download/m0_63168877/88807333>
 

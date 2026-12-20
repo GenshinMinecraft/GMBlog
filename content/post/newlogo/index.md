@@ -77,9 +77,9 @@ categories:
 
 当然，我们的设计师还不忘整点花活: 
 
-![IMG_20240220_115736_774.jpg](https://img.genmin.icu/p/newlogo/IMG_20240220_115736_774.jpg)
+![](https://img.genmin.icu/p/newlogo/IMG_20240220_115736_774.jpg)
 
-![IMG_20240220_120308_206.jpg](https://img.genmin.icu/p/newlogo/IMG_20240220_120308_206.jpg)
+![](https://img.genmin.icu/p/newlogo/IMG_20240220_120308_206.jpg)
 
 非常期待他的作品（
 

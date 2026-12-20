@@ -75,7 +75,7 @@ python3 main.py -s [超级管理员的 Telegram ID] -a [普通管理员的 Teleg
 
 简单好用爱用
 
-![alt text](https://img.genmin.icu/p/submanager/image.png)
+![](https://img.genmin.icu/p/submanager/image.png)
 
 ## 结尾
 

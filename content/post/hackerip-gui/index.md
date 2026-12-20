@@ -14,9 +14,9 @@ categories:
 
 又是一日闲来无事，为 [IP-Hacker](https://github.com/rsbench/IP-Hacker) 项目写了个 GUI 界面
 
-![alt text](https://img.genmin.icu/p/hackerip-gui/image.png)
+![](https://img.genmin.icu/p/hackerip-gui/image.png)
 
-![alt text](<https://img.genmin.icu/p/hackerip-gui/2025-06-30 11-06-49.gif>)
+![](<https://img.genmin.icu/p/hackerip-gui/2025-06-30 11-06-49.gif>)
 
 项目存放于 [IP-Hacker](https://github.com/rsbench/IP-Hacker) 的 `./gui` 目录下
 

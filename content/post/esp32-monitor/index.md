@@ -212,7 +212,7 @@ loop {
 
 效果还是可以的，我整了条很短的线给他接在了插座旁，被监测端开机自启，开机即可传输数据
 
-![alt text](https://img.genmin.icu/p/esp32-monitor/image.png)
+![](https://img.genmin.icu/p/esp32-monitor/image.png)
 
 就这样吧，坐在电脑桌前，拿着手柄，一转头就可以看看电脑信息
 

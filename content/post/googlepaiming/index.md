@@ -59,7 +59,7 @@ Sitemap 可以让 Google 更好地爬取你的网站
 
 输入站点地图 URL 后即可完成提交
 
-![Alt text](https://img.genmin.icu/p/googlepaiming/image-1.png)
+![](https://img.genmin.icu/p/googlepaiming/image-1.png)
 
 ## 3.访问速度以及优化
 ### PageSpeed Insights
@@ -69,7 +69,7 @@ Google 会参考**用户的体验**来进行排序，因此一个好的界面以
 
 你可以通过 [Google 官方工具 PageSpeed Insights](https://pagespeed.web.dev/) 来检测你的网站的得分
 
-![Alt text](https://img.genmin.icu/p/googlepaiming/image-2.png)
+![](https://img.genmin.icu/p/googlepaiming/image-2.png)
 
 一般来说，得分 95+ 的网站优化已经顶破天了，无需继续优化
 
@@ -131,13 +131,13 @@ HTTPS 也是 Google 所看重的内容之一，相信开启 HTTPS 对于各位�
 
 当收录了你的站点时，请手动将博客文章地址输入到 Search Console 中的搜索框内
 
-![Alt text](https://img.genmin.icu/p/googlepaiming/image-4.png)
+![](https://img.genmin.icu/p/googlepaiming/image-4.png)
 
 这样会让 Google 查询你输入的网址**是否已经收录**，一般是没有的
 
 然后点击`请求编入索引`
 
-![Alt text](https://img.genmin.icu/p/googlepaiming/image-5.png)
+![](https://img.genmin.icu/p/googlepaiming/image-5.png)
 
 这样就可以手动让 Google 收录网址了
 

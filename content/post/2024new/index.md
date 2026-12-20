@@ -41,7 +41,7 @@ Hi! 这里是 `High Ping Network` 的官方博客
 
 这一名字具有***自嘲***与***搞笑***的特点，并在**我们的投票中**胜出
 
-![4cac034a8cb3b84cef52931f1bbcbfd7.png](https://i.miji.bid/2024/01/01/4cac034a8cb3b84cef52931f1bbcbfd7.png)
+![](https://i.miji.bid/2024/01/01/4cac034a8cb3b84cef52931f1bbcbfd7.png)
 
 由于不希望让 ASN Name 变得那么长，所以我们将 `High Ping Network` 中的 `Network` 删去了
 

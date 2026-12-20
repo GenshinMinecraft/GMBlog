@@ -364,19 +364,19 @@ wg
 本次测试模型为Dell-E-2
 
 以下为一些测试图片
-![IMG_20240128_121534_386.jpg](https://s2.loli.net/2024/01/28/qVFYhtH4Ur5oadD.jpg)
+![](https://s2.loli.net/2024/01/28/qVFYhtH4Ur5oadD.jpg)
 
-![IMG_20240128_121517_855.jpg](https://s2.loli.net/2024/01/28/Ls4TVC9wlh8bZSQ.jpg)
+![](https://s2.loli.net/2024/01/28/Ls4TVC9wlh8bZSQ.jpg)
 
-![IMG_20240128_121524_445.jpg](https://s2.loli.net/2024/01/28/Iu7TqGdoPYWOz2n.jpg)
+![](https://s2.loli.net/2024/01/28/Iu7TqGdoPYWOz2n.jpg)
 
-![IMG_20240128_121432_984.jpg](https://s2.loli.net/2024/01/28/igxcDpSralfuWUI.jpg)
+![](https://s2.loli.net/2024/01/28/igxcDpSralfuWUI.jpg)
 
-![IMG_20240128_121437_668.jpg](https://s2.loli.net/2024/01/28/ajPFKs64OzH1MJu.jpg)
+![](https://s2.loli.net/2024/01/28/ajPFKs64OzH1MJu.jpg)
 
-![IMG_20240128_121509_439.jpg](https://s2.loli.net/2024/01/28/wA3D1fVuhk7HFMr.jpg)
+![](https://s2.loli.net/2024/01/28/wA3D1fVuhk7HFMr.jpg)
 
-![IMG_20240128_121449_545.jpg](https://s2.loli.net/2024/01/28/2REOmHtvBqyzLVN.jpg)
+![](https://s2.loli.net/2024/01/28/2REOmHtvBqyzLVN.jpg)
 我们可以看到，图片生成效果大抵还是不错的。
 但是作为AI绘图的老毛病，画人和画手多少还是有点大病。特别是人，就像是拼贴画一样，这里一个部件那里一个部件。整个看下来非常的不协调。
 总的来说作为生成式的绘图AI他已经非常不错了，完全可以日常使用。~~只要他不涉及到绘制人像~~
@@ -386,7 +386,7 @@ wg
 
 ## 番外
 你甚至可以用来当作化学实验室使用
-![Screenshot_20240128_131318_com.openai.chatgpt.jpg](https://s2.loli.net/2024/01/28/iRO7fb4mTuyCvkc.jpg)
+![](https://s2.loli.net/2024/01/28/iRO7fb4mTuyCvkc.jpg)
 是不是还挺好玩
 后续会有一篇文章来更新Openai提示词
 

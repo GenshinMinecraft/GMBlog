@@ -25,11 +25,11 @@ Hi，这里是 GenshinMinecraft
 
 310 天前，也就是 2025.12.26，酒神在 NodeSeek 发了个[帖子](https://www.nodeseek.com/post-558030-1)
 
-![alt text](https://img.genmin.icu/p/reviewnodeget/9E184267-757C-4C38-94FF-705B7E563239.png)
+![](https://img.genmin.icu/p/reviewnodeget/9E184267-757C-4C38-94FF-705B7E563239.png)
 
 当时的我刚好完成了 [Komari 教程](https://genmin.icu/p/komari-intro/)的编写 ([站内链接](https://www.nodeseek.com/post-450934-1))，以及 [komari-monitor-rs](https://github.com/GenshinMinecraft/komari-monitor-rs) 的稳定，手上非常闲，鉴于又有监控项目开发经验，那必然是要参与一下开发的
 
-![alt text](https://img.genmin.icu/p/reviewnodeget/image.png)
+![](https://img.genmin.icu/p/reviewnodeget/image.png)
 
 其实，我是没有想过我会成为 NodeGet 的核心开发者的，当时我的想法是: 按开发者经验来算，我肯定不算多，但是我很喜欢开发一些**项目外围**的东西。虽然后面没有实现就是啦
 
@@ -138,7 +138,7 @@ NodeGet 本体更像是一个**由多个功能部分拼凑的**大服务，但�
 
 NodeGet 后端开发者有，且仅有我一个，我在 Github 的数据中，为 NodeGet 贡献了超过 400,000 行的 Diff
 
-![alt text](https://img.genmin.icu/p/reviewnodeget/image-1.png)
+![](https://img.genmin.icu/p/reviewnodeget/image-1.png)
 
 前端开发者有很多，都是酒神邀请来的具有丰富经验的开发者，在此也同样感谢前端开发者的贡献
 

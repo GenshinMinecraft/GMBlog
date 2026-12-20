@@ -27,7 +27,7 @@ Hi，这里是 GenshinMinecraft
 - 第一个就是原本为**光猫拨号**且无法更改为桥接模式，性能较为**孱弱**，并且有 IP 网段冲突，非常不好配置，[前文](https://genmin.icu/p/updatenetwork/#%E8%BD%AF%E8%B7%AF%E7%94%B1)也有提及
 
 - 第二个就是布线太杂乱，到处飞来飞去的，观感不好
-    ![alt text](https://img.genmin.icu/p/updatenetwork2/image.png)
+    ![](https://img.genmin.icu/p/updatenetwork2/image.png)
 
 - 第三个就是我想折腾了，这么大个机箱不太需要软路由了，直接玩 ALL IN BOOM 多好
 
@@ -41,7 +41,7 @@ Hi，这里是 GenshinMinecraft
 
 后面我受不了了，直接闲鱼买俩超级密码得了
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-1.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-1.png)
 
 挺便宜的，加起来 4R 不到
 
@@ -70,15 +70,15 @@ Hi，这里是 GenshinMinecraft
 
 以中国移动为例，打开移动 APP，首页打开`宽带专区`
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-2.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-2.png)
 
 往下滑**滑到底**，打开`宽带排障`
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-3.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-3.png)
 
 等待一会，应该会检测出来:
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-4.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-4.png)
 
 主要看`光猫断电`这一块，如果显示有问题则为无法控制
 
@@ -90,11 +90,11 @@ Hi，这里是 GenshinMinecraft
 
 两个网线一连，EasePi R1 PRO 一拨号就行了
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-5.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-5.png)
 
 满怀欣喜开 MWAN3 去负载均衡去了，下游测试直接给我**爆了**
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/04086937-FB79-4E93-AA02-18A676C9D44A.png)
+![](https://img.genmin.icu/p/updatenetwork2/04086937-FB79-4E93-AA02-18A676C9D44A.png)
 
 我至今没考虑到 RK3568 跑拨号 + 负载均衡能撑爆 CPU
 
@@ -108,7 +108,7 @@ Hi，这里是 GenshinMinecraft
 
 什么破软路由给我滚一边去，直接买一堆 8125 网卡往上插
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-6.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-6.png)
 
 > 折腾家庭网络就是 8125 大聚会
 > USB 网卡是 8125 TO USB
@@ -125,7 +125,7 @@ Hi，这里是 GenshinMinecraft
 
 我推荐**任何人**使用 8125，全平台**驱动支持非常好**且 8125BG 不带散热器照样跑
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-8.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-8.png)
 
 可惜，PCIE 接口不够多，以后拓展空间没多少了，还想弄个显卡来着
 
@@ -143,7 +143,7 @@ Hi，这里是 GenshinMinecraft
 
 由此，**不能**再依赖 FnOS 的图形化网络配置 (这玩意甚至连个 PPPoE 都没有，只有静态 / DHCP)
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-7.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-7.png)
 
 配网还是很简单的，Linux 配置比 Openwrt 还是要省心很多的，至少非常符合网管直觉
 
@@ -169,15 +169,15 @@ NAT1 在 Linux 配置较为麻烦，不过 Linux 本机肯定是 NAT1 的，下�
 
 > 广西省内
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/3124859C-6D99-4C25-925E-FE7C948212E5.png)
+![](https://img.genmin.icu/p/updatenetwork2/3124859C-6D99-4C25-925E-FE7C948212E5.png)
 
 > 十分钟安装崩铁
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-9.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-9.png)
 
 > 我家跨上了「信息高速路」
 
-![alt text](https://img.genmin.icu/p/updatenetwork2/image-10.png)
+![](https://img.genmin.icu/p/updatenetwork2/image-10.png)
 
 其实貌似一切折腾都回到了原点，一开始路由器拨号 + 软路由负载均衡也是这个数字...
 

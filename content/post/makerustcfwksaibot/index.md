@@ -53,7 +53,7 @@ API_KEY 需要自己申请:
 - 创建令牌
 - 创建自定义令牌
 - 填写如下信息: 
-	![IMG_20240617_211627_799.jpg](https://img.genmin.icu/p/makerustcfwksaibot/IMG_20240617_211627_799.jpg)
+	![](https://img.genmin.icu/p/makerustcfwksaibot/IMG_20240617_211627_799.jpg)
 - 其他保持默认即可，无需更改
 - 创建令牌，复制好令牌并**保存好**
 
@@ -121,7 +121,7 @@ TELEGRAM_BOTTOKEN="xxx" \
 
 当你做完上面的一切的时候，就可以正常使用 Bot 了，具体的使用方法可以向 Bot 发送 `/start` 查看:
 
-![IMG_20240621_125454_956.jpg](https://img.genmin.icu/p/makerustcfwksaibot/IMG_20240621_125454_956.jpg)
+![](https://img.genmin.icu/p/makerustcfwksaibot/IMG_20240621_125454_956.jpg)
 
 ## 小结
 

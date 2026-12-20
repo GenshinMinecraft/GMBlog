@@ -45,7 +45,7 @@ categories:
 
 <https://docs.espressif.com/projects/esp-at/zh-cn/release-v2.3.0.0_esp8266/Compile_and_Develop/How_to_set_AT_port_pin.html>
 
-![alt text](https://img.genmin.icu/p/esp8266-espat/41874FDF-0A45-4FC8-A071-57BE02C5C702.png)
+![](https://img.genmin.icu/p/esp8266-espat/41874FDF-0A45-4FC8-A071-57BE02C5C702.png)
 
 很简单，重新编译即可
 
@@ -55,7 +55,7 @@ categories:
 
 `customized_partitions/raw_data/factory_param/factory_param_data.csv`
 
-![alt text](image.png)
+![](image.png)
 
 在这里，更改成 1,3 即可，作为 UART0 端口
 
@@ -65,7 +65,7 @@ categories:
 
 最终效果如下:
 
-![alt text](https://img.genmin.icu/p/esp8266-espat/B60ACB71-D1A2-4C38-BC18-E19F7A62E120.png)
+![](https://img.genmin.icu/p/esp8266-espat/B60ACB71-D1A2-4C38-BC18-E19F7A62E120.png)
 
 ## 下载链接
 

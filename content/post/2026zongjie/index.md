@@ -1066,7 +1066,7 @@ TODO
 
 > Rust 占比超过了 50% 啊
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Pixelify+Sans&size=40&pause=1000&random=false&width=800&lines=WE+LOVE+OPEN-SOURCE+--Arduino)](https://git.io/typing-svg)
+[![](https://readme-typing-svg.herokuapp.com?font=Pixelify+Sans&size=40&pause=1000&random=false&width=800&lines=WE+LOVE+OPEN-SOURCE+--Arduino)](https://git.io/typing-svg)
 
 热力图主要集中在前半年:
 

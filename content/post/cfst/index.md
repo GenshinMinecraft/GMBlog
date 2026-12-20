@@ -44,7 +44,7 @@ Binary 部署有多简单呢？
 
 首先，请下载来自 [Github Release](https://github.com/GenshinMinecraft/CloudflareSpeedtest-Slave/releases) 的最新 Binary，目前最新版本为 0.0.4
 
-![alt text](https://img.genmin.icu/p/cfst/image.png)
+![](https://img.genmin.icu/p/cfst/image.png)
 
 在这里选择与你系统和架构相符的下载至你的机器上即可: (下面示例为 Arm64)
 ```bash
