@@ -6,7 +6,7 @@ slug: secondgame
 image: https://img.genmin.icu/p/secondgame/image-4.png
 categories:
     - Main
-    - 监控
+    - 二次元
 ---
 
 # 我的二游经历 | 二游对我的影响
