@@ -28,12 +28,16 @@ Hi，这里是 GenshinMinecraft
 你可以通过下面的方式找到我:
 
 - Github: https://github.com/GenshinMinecraft
+  
   ![alt text](image-30.png)
 - Telegram: https://t.me/C1oudF1are
+  
   ![alt text](image-31.png)
 - Telegram Channel: https://t.me/we_love_opensource
+  
   ![alt text](image-32.png)
 - My Blog: https://genmin.icu
+  
   ![alt text](image-33.png)
 - E-mail: gm@highp.ing
 
@@ -74,7 +78,7 @@ Hi，这里是 GenshinMinecraft
 
 平均下来，要 49 天才产出一次博文
 
-而且这少的可怜的 9 篇中，还有 4 篇适合 NodeGet 强相关的，硬要算的话 [「优雅地使用 Rust 进行 ICMP Ping」](https://genmin.icu/p/pingpong/)也能算一篇和 NodeGet 弱关联的
+而且这少的可怜的 9 篇中，还有 4 篇是和 NodeGet 强相关的，硬要算的话 [「优雅地使用 Rust 进行 ICMP Ping」](https://genmin.icu/p/pingpong/)也能算一篇和 NodeGet 弱关联的
 
 今年博文阅读 / 评论量加起来 都没有去年年底写的一篇[「Komari 从入门到入土」](https://genmin.icu/p/komari-intro/)的零头高
 
