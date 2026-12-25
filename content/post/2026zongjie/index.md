@@ -316,7 +316,7 @@ Hi，这里是 GenshinMinecraft
 
 下面是我在高中的日常:
 
-![alt text](image-58.png)
+![](image-58.png)
 
 #### 人际关系
 
@@ -974,7 +974,7 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 去年我写到:
 
-![alt text](image-34.png)
+![](image-34.png)
 
 不好意思，听的最多还是这两首
 
@@ -982,13 +982,13 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 下面是今年收藏的一些**洛天依**的歌曲，不过网易云很多 V+ 曲子并不会带有「洛天依 Official」，所以不是很全
 
-![alt text](image-35.png)
+![](image-35.png)
 
 其中今年最爱的是[「异样的风暴中心」](https://music.163.com/song?id=535915977)。However，我是在关注到红叉事件之后，才听这首歌的
 
 难怪被抄袭，这真好听吧，虽然已经是 16 年的曲子了，而且至今 B 站连百万播放都没有
 
-![alt text](image-36.png)
+![](image-36.png)
 
 最印象深刻的是官方调的[「唱山」](https://music.163.com/song?id=3386983734&uct2=U2FsdGVkX19uG35PZtNRDdDUMYoAvOxu75zeG8mzCKs=)
 
@@ -1166,7 +1166,7 @@ TODO
 
 MM3A 是我最喜欢的音箱，没有之一
 
-![alt text](image-53.png)
+![](image-53.png)
 
 之后我会写一篇有关其文章，敬请期待
 
@@ -1174,7 +1174,7 @@ MM3A 是我最喜欢的音箱，没有之一
 
 ### Huawei Watch Fit 5
 
-![alt text](image-54.png)
+![](image-54.png)
 
 华为我有**四不骂**
 
@@ -1189,13 +1189,13 @@ MM3A 是我最喜欢的音箱，没有之一
 
 ### 水月雨 布丁
 
-![alt text](image-57.png)
+![](image-57.png)
 
 又一个水家的设备，我买的是洛天依联名款，而且只要 200 出头
 
 非联名款也要 199，联名只要 201，两块钱给他了
 
-![alt text](image-55.png)
+![](image-55.png)
 
 这个是我最近用过的比较物美价廉的耳机，同样地，之后也会有一篇文章留给他
 
@@ -1211,11 +1211,11 @@ MM3A 是我最喜欢的音箱，没有之一
 
 我妈从`华为 Mate 50` 换了个 `K100 Pro`，16+512，价格 3999，官方线下店国补自提
 
-![alt text](image-59.png)
+![](image-59.png)
 
 我爹我本来想推荐同样的米家设备的，但是他比我手更快，从 OPPO Find N2 换了个全家最贵的设备——**`华为 Mate 90 Pro Max`**
 
-![alt text](image-56.png)
+![](image-56.png)
 
 可惜了，不然我让他买小米数字系列超大杯了
 
@@ -1227,57 +1227,57 @@ MM3A 是我最喜欢的音箱，没有之一
 
 我的闲鱼年报真王朝了，由于我今年满了 16，终于能在闲鱼卖东西了
 
-![alt text](image-37.png)
+![](image-37.png)
 
 > 我真的很爱刷购物软件
 
-![alt text](image-40.png)
+![](image-40.png)
 
 > 至于吗？
 
 ### QQ
 
-![alt text](image-41.png)
+![](image-41.png)
 
-![alt text](image-42.png)
+![](image-42.png)
 
-![alt text](image-43.png)
+![](image-43.png)
 
 > 竟然不是全勤吗？
 
 ### Bilibili
 
-![alt text](image-44.png)
+![](image-44.png)
 
-![alt text](image-45.png)
+![](image-45.png)
 
-![alt text](image-48.png)
+![](image-48.png)
 
 > 全是中考前看的
 
-![alt text](image-46.png)
+![](image-46.png)
 
-![alt text](image-47.png)
+![](image-47.png)
 
 > 我真的很爱 Testv
 
 ### 微信
 
-![alt text](image-49.png)
+![](image-49.png)
 
-![alt text](image-50.png)
+![](image-50.png)
 
 ### 支付宝
 
-![alt text](image-51.png)
+![](image-51.png)
 
-![alt text](image-52.png)
+![](image-52.png)
 
 > 只能说全年收支平衡吧...?
 
 ### 美团
 
-![alt text](image-61.png)
+![](image-61.png)
 
 > 我是美团代付王，我们聚餐的每一笔美团订单几乎**都是我付款**的，所以导致这么高的
 
@@ -1293,6 +1293,6 @@ MM3A 是我最喜欢的音箱，没有之一
 
 也欢迎关注我的 Telegram 个频 *(QQ 空间)*: <https://t.me/we_love_opensource>
 
-![alt text](image-60.png)
+![](image-60.png)
 
 写到这里竟然有 1w3 字，太神奇了，又是一篇突破字数上限的字
