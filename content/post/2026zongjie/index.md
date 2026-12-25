@@ -5,7 +5,7 @@ date: 2026-12-31
 build:
     list: never
 slug: 2026zongjie
-image: 
+image: https://img.genmin.icu/p/2026zongjie/image-62.png
 categories:
     - Main
     - 总结
