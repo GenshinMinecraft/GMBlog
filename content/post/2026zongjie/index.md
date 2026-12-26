@@ -1,9 +1,7 @@
 ---
 title: 我的 2026 年度总结！
 description: Glad to see you, 2027!
-date: 2026-12-31
-build:
-    list: never
+date: 2026-12-26
 slug: 2026zongjie
 image: https://img.genmin.icu/p/2026zongjie/image-62.png
 categories:
