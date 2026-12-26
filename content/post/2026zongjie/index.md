@@ -1008,31 +1008,31 @@ O 作为我的启蒙老师，不知道为什么就玩不下去
 
 ### 网易云年度报告
 
-![alt text](image-63.png)
+![](https://img.genmin.icu/p/2026zongjie/image-63.png)
 
 > 展示实力这一块
 
 > 也就是说，全年超过 **三分之一** 的时间在网易云中，虽然大多数都是晚上开的
 
-![alt text](image-64.png)
+![](https://img.genmin.icu/p/2026zongjie/image-64.png)
 
 > 这么多年来都没有一次全勤，唉
 
-![alt text](image-65.png)
+![](https://img.genmin.icu/p/2026zongjie/image-65.png)
 
-![alt text](image-67.png)
+![](https://img.genmin.icu/p/2026zongjie/image-67.png)
 
 > HOYO-MiX 立大功这一块，太牛逼了
 
-![alt text](image-66.png)
+![](https://img.genmin.icu/p/2026zongjie/image-66.png)
 
 > 魔女的夜宴也害人啊，都多少年前玩的游戏了
 
-![alt text](image-68.png)
+![](https://img.genmin.icu/p/2026zongjie/image-68.png)
 
 > 一边米哈游，一边 V+，真的神了
 
-![alt text](image-69.png)
+![](https://img.genmin.icu/p/2026zongjie/image-69.png)
 
 > 解解还是挚爱，其他正常
 
